@@ -1782,6 +1782,22 @@ input[type="range"].veebee-slider::-moz-range-thumb {
   color: var(--brand-navy);
   margin-top: 2rem;
   margin-bottom: 0.75rem;
+  scroll-margin-top: 6rem;
+}
+
+.doc-content h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--brand-navy-mid);
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.doc-section {
+  scroll-margin-top: 6rem;
+  margin-top: 2.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
 }
 
 .doc-content p,
