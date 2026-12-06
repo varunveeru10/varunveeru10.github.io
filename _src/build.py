@@ -20,10 +20,10 @@ SITE = "https://veebeecodes.me/"
 PLAY_DEV = "https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps"
 
 NAV = [
-    ("apps", "Apps", "index.html#apps"),
-    ("soon", "Coming soon", "index.html#soon"),
-    ("tools", "Tools", "index.html#tools"),
-    ("studio", "Studio", "index.html#studio"),
+    ("apps", "Apps", "/#apps"),
+    ("soon", "Coming soon", "/#soon"),
+    ("tools", "Tools", "/#tools"),
+    ("studio", "Studio", "/#studio"),
 ]
 
 
@@ -78,7 +78,7 @@ def header(active):
     )
     return f"""  <header class="nav">
     <div class="wrap bar">
-      <a class="brand" href="index.html" aria-label="VeeBee Code Apps home"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
+      <a class="brand" href="/" aria-label="VeeBee Code Apps home"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
       <nav class="links" id="site-links" aria-label="Main">
 {links}
       </nav>
@@ -93,7 +93,7 @@ FOOTER = f"""  <footer class="footer">
     <div class="wrap">
       <div class="cols">
         <div class="about">
-          <a class="brand" href="index.html"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
+          <a class="brand" href="/"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
           <p>An independent Android studio in Bengaluru, India. We make focused, well-crafted apps for everyday life.</p>
           <div class="social">
             <a href="mailto:contact@veebeecodes.me" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
@@ -104,10 +104,10 @@ FOOTER = f"""  <footer class="footer">
         <div>
           <h4>Apps</h4>
           <ul>
-            <li><a href="index.html#finance-calculator">Finance Calculator</a></li>
-            <li><a href="index.html#tamilan-calendar">Tamilan Calendar</a></li>
-            <li><a href="index.html#soon">VeeBee Player <span style="color:var(--dim)">· soon</span></a></li>
-            <li><a href="index.html#soon">Calendar editions <span style="color:var(--dim)">· soon</span></a></li>
+            <li><a href="/#finance-calculator">Finance Calculator</a></li>
+            <li><a href="/#tamilan-calendar">Tamilan Calendar</a></li>
+            <li><a href="/#soon">VeeBee Player <span style="color:var(--dim)">· soon</span></a></li>
+            <li><a href="/#soon">Calendar editions <span style="color:var(--dim)">· soon</span></a></li>
           </ul>
         </div>
         <div>
