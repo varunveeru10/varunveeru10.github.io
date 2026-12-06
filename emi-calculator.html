@@ -1,30 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#F8FAFC">
+  <meta name="theme-color" content="#040817">
   <title>Loan EMI Calculator | Online Home, Car &amp; Personal Loan EMI Planner | VeeBee</title>
   <meta name="description" content="Calculate monthly loan EMI, total interest, and amortisation breakdown for home, car, and personal loans in India. Instant, offline-capable, and your inputs never leave your browser.">
   <link rel="canonical" href="https://veebeecodes.me/emi-calculator.html">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://veebeecodes.me/emi-calculator.html">
+  <meta property="og:site_name" content="VeeBee Code Apps">
   <meta property="og:title" content="Loan EMI Calculator | Online Home, Car &amp; Personal Loan EMI Planner | VeeBee">
   <meta property="og:description" content="Calculate monthly loan EMI, total interest, and amortisation breakdown for home, car, and personal loans in India. Instant, offline-capable, and your inputs never leave your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://veebeecodes.me/emi-calculator.html">
   <meta property="og:image" content="https://veebeecodes.me/assets/og-image.png">
-
-  <!-- Twitter -->
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Loan EMI Calculator | Online Home, Car &amp; Personal Loan EMI Planner | VeeBee">
   <meta name="twitter:description" content="Calculate monthly loan EMI, total interest, and amortisation breakdown for home, car, and personal loans in India. Instant, offline-capable, and your inputs never leave your browser.">
   <meta name="twitter:image" content="https://veebeecodes.me/assets/og-image.png">
-
-  <!-- Structured Data: WebApplication -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="calc.css">
   <script type="application/ld+json">
+[
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
@@ -37,11 +39,7 @@
       "priceCurrency": "INR"
     },
     "description": "Interactive online loan EMI calculator for home, car, and personal loans in India with monthly amortization breakdown."
-  }
-  </script>
-
-  <!-- Structured Data: FAQPage -->
-  <script type="application/ld+json">
+  },
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -80,56 +78,28 @@
       }
     ]
   }
+]
   </script>
-
-  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to content</a>
-
-  <!-- Floating Header -->
-  <header class="floating-header">
-    <nav class="nav-pill" aria-label="Primary Navigation">
-      <a href="index.html" class="logo">
-        <img src="assets/logo-mark.png" alt="" class="logo-img" width="87" height="32">
-        <span class="logo-text"><span class="brand-vb">VeeBee</span> Code Apps</span>
-      </a>
-
-      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links" id="nav-toggle-btn" onclick="toggleMenu()">
-        <svg class="icon-hamburger" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7"/>
-        </svg>
-        <svg class="icon-close" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
-      </button>
-
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html#showcase" onclick="closeMenu()">Flagship App</a></li>
-        <li class="nav-dropdown">
-          <a href="emi-calculator.html" class="nav-dropdown-toggle active" aria-current="page">Calculators ▾</a>
-          <ul class="nav-dropdown-menu">
-            <li><a href="emi-calculator.html" class="active" onclick="closeMenu()">Loan EMI Calculator</a></li>
-            <li><a href="sip-calculator.html" onclick="closeMenu()">SIP Return Calculator</a></li>
-            <li><a href="income-tax-calculator-fy-2026-27.html" onclick="closeMenu()">Income Tax (FY 2026–27)</a></li>
-          </ul>
-        </li>
-        <li><a href="index.html#live-calculator" onclick="closeMenu()">Live Calculator</a></li>
-        <li><a href="index.html#apps" onclick="closeMenu()">App Suite</a></li>
-        <li><a href="index.html#why-veebee" onclick="closeMenu()">Principles</a></li>
-        <li><a href="index.html#faq" onclick="closeMenu()">FAQ</a></li>
-        <li><a href="privacy.html" onclick="closeMenu()">Privacy</a></li>
-        <li>
-          <a href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Demi_calc_header" class="nav-cta" target="_blank" rel="noopener">
-            <img src="assets/google-play-white.png" alt="" width="14" height="17" class="gp-icon-img" aria-hidden="true">
-            <span>Get on Google Play</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div></div>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="nav">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="VeeBee Code Apps home"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
+      <nav class="links" id="site-links" aria-label="Main">
+        <a href="index.html#apps">Apps</a>
+        <a href="index.html#soon">Coming soon</a>
+        <a href="index.html#tools" aria-current="page">Tools</a>
+        <a href="index.html#studio">Studio</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" data-magnetic href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dnav">Get the apps</a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-links"><span></span><span></span><span></span></button>
+    </div>
   </header>
-
-  <main id="main-content" class="container" style="padding-top: 1.5rem;">
+  <main id="main">
+<div class="wrap calc-page">
     <!-- Breadcrumb -->
     <nav class="breadcrumb-nav" aria-label="Breadcrumb">
       <ol class="breadcrumb-list">
@@ -367,70 +337,8 @@
         </a>
       </div>
     </div>
-  </main>
-
-  <!-- Studio Footer -->
-  <footer class="studio-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="assets/logo-full.png" alt="VeeBee Code Apps Logo" class="footer-brand-logo" width="104" height="52" loading="lazy">
-          <p>
-            Independent Android application engineering studio building high-precision utility tools that respect user privacy.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h5>Online Calculators</h5>
-          <ul>
-            <li><a href="emi-calculator.html" class="active">Loan EMI Calculator</a></li>
-            <li><a href="sip-calculator.html">SIP Return Calculator</a></li>
-            <li><a href="income-tax-calculator-fy-2026-27.html">Income Tax (FY 2026–27)</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h5>Application Suite</h5>
-          <ul>
-            <li><a href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Demi_page_footer" target="_blank" rel="noopener">VeeBee: Finance Calculator</a></li>
-            <li><a href="index.html#apps">Upcoming Studio Roadmap</a></li>
-            <li><a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Demi_page_footer" target="_blank" rel="noopener">Google Play Developer Page ↗</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h5>Legal &amp; Policies</h5>
-          <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="disclaimer.html">Financial Disclaimer</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h5>Contact &amp; Location</h5>
-          <ul>
-            <li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li>
-            <li><a href="https://www.linkedin.com/company/veebeecodes/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-            <li style="color: var(--text-dim); font-size: 0.88rem; margin-top: 0.35rem;">
-              Bangalore, Karnataka, India
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-disclaimer">
-        Calculations, projections, and tax estimates provided on this page are for illustrative and educational purposes only and do not constitute formal lending or financial advice. See our <a href="disclaimer.html">full disclaimer</a>.
-      </div>
-
-      <div class="footer-bottom">
-        <div>&copy; 2026 VeeBee Code Apps. All rights reserved.</div>
-        <div>Independent Android Software Studio</div>
-      </div>
     </div>
-  </footer>
-
-  <script>
+    <script>
     function toggleMenu() {
       const menu = document.getElementById('nav-links');
       const btn = document.getElementById('nav-toggle-btn');
@@ -610,5 +518,53 @@
     // Initialize on page load
     document.addEventListener('DOMContentLoaded', calculateEmi);
   </script>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="cols">
+        <div class="about">
+          <a class="brand" href="index.html"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
+          <p>An independent Android studio in Bengaluru, India. We make focused, well-crafted apps for everyday life.</p>
+          <div class="social">
+            <a href="mailto:contact@veebeecodes.me" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+            <a href="https://www.linkedin.com/company/veebeecodes/" aria-label="LinkedIn" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13v5.43h-4v-4.81c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.89h-4v-11Z"/></svg></a>
+            <a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps" aria-label="Google Play" rel="noopener"><img src="assets/img/play-white.webp" alt="" width="18" height="18" style="width:18px;height:auto"></a>
+          </div>
+        </div>
+        <div>
+          <h4>Apps</h4>
+          <ul>
+            <li><a href="index.html#finance-calculator">Finance Calculator</a></li>
+            <li><a href="index.html#tamilan-calendar">Tamilan Calendar</a></li>
+            <li><a href="index.html#soon">VeeBee Player <span style="color:var(--dim)">· soon</span></a></li>
+            <li><a href="index.html#soon">Calendar editions <span style="color:var(--dim)">· soon</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="emi-calculator.html">EMI calculator</a></li>
+            <li><a href="sip-calculator.html">SIP calculator</a></li>
+            <li><a href="income-tax-calculator-fy-2026-27.html">Income tax FY 2026-27</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of service</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wordmark" aria-hidden="true">VeeBee</div>
+      <div class="base">
+        <span>© <span data-year>2026</span> VeeBee Code Apps · Bengaluru, India</span>
+        <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>

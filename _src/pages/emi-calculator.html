@@ -1,0 +1,481 @@
+<!--META
+{
+  "title": "Loan EMI Calculator | Online Home, Car & Personal Loan EMI Planner | VeeBee",
+  "description": "Calculate monthly loan EMI, total interest, and amortisation breakdown for home, car, and personal loans in India. Instant, offline-capable, and your inputs never leave your browser.",
+  "path": "emi-calculator.html",
+  "nav": "tools",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "VeeBee Online Loan EMI Calculator",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "description": "Interactive online loan EMI calculator for home, car, and personal loans in India with monthly amortization breakdown."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What mathematical formula is used to calculate loan EMI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Loan EMI is calculated using the standard reducing-balance annuity formula: EMI = [P × r × (1 + r)^n] / [(1 + r)^n - 1], where P is Principal loan amount, r is the monthly interest rate (annual rate divided by 12 and 100), and n is the total number of monthly installments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does increasing loan tenure affect EMI and total interest payable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A longer loan tenure lowers your monthly EMI payment, making it more affordable on a monthly cash flow basis. However, because you are borrowing the money for more time, the compounding interest increases substantially, resulting in much higher total interest paid over the life of the loan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this online calculator send my financial details to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculator runs 100% client-side in your web browser using vanilla JavaScript. No loan amounts, interest rates, or calculations are ever transmitted across the network or stored on remote servers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export a clean 1-page PDF loan report with full amortization schedule?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our native Android app 'VeeBee: Finance Calculator' offers comprehensive loan amortization schedules, pre-payment analysis, and client-ready 1-page PDF and PNG export."
+          }
+        }
+      ]
+    }
+  ],
+  "head_extra": "\n  <link rel=\"stylesheet\" href=\"calc.css\">"
+}
+META-->
+    <div class="wrap calc-page">
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="breadcrumb-sep" aria-hidden="true">/</li>
+        <li><span>Calculators</span></li>
+        <li class="breadcrumb-sep" aria-hidden="true">/</li>
+        <li class="breadcrumb-current" aria-current="page">Loan EMI Calculator</li>
+      </ol>
+    </nav>
+
+    <!-- Page Title & Header -->
+    <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+      <span class="section-eyebrow">Financial Planning Tool</span>
+      <h1 class="section-title" style="font-size: 2.25rem;">Loan EMI Calculator for Home, Car &amp; Personal Loans</h1>
+      <p class="section-desc" style="margin-inline: 0; max-width: 760px;">
+        Plan your borrowing with precision. Calculate your exact Equated Monthly Installment (EMI), overall interest burden, and principal payoff ratio using standard reducing balance mathematical formulas. Your inputs never leave your browser.
+      </p>
+    </div>
+
+    <!-- Interactive Calculator Card -->
+    <div class="calc-demo-card">
+      <div class="calc-presets-bar">
+        <span class="calc-presets-label">Popular Loan Presets:</span>
+        <div class="calc-preset-group" role="group" aria-label="Quick Loan Presets">
+          <button type="button" class="preset-chip is-active" id="chip-home" onclick="setPreset(2500000, 8.5, 20, this)">Home Loan • ₹25L</button>
+          <button type="button" class="preset-chip" id="chip-car" onclick="setPreset(1000000, 9.2, 5, this)">Car Loan • ₹10L</button>
+          <button type="button" class="preset-chip" id="chip-personal" onclick="setPreset(500000, 12.5, 3, this)">Personal Loan • ₹5L</button>
+        </div>
+      </div>
+
+      <div class="calc-demo-body">
+        <!-- Controls Column -->
+        <div class="calc-sliders">
+          <!-- Loan Amount -->
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="input-amount-val">Loan Amount (₹)</label>
+              <input type="text" id="input-amount-val" class="calc-val-input" inputmode="decimal" value="₹ 25,00,000" oninput="parseAmountInput(this.value)" onblur="blurAmountInput(this.value)" aria-label="Loan Amount in Rupees">
+            </div>
+            <input type="range" id="slider-amount" class="veebee-slider" min="50000" max="10000000" step="25000" value="2500000" aria-label="Loan Amount Slider" oninput="syncAmountSlider(this.value)">
+            <div class="slider-scale">
+              <span>₹ 50K</span>
+              <span>₹ 25L</span>
+              <span>₹ 50L</span>
+              <span>₹ 1 Cr</span>
+            </div>
+          </div>
+
+          <!-- Interest Rate -->
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="input-rate-val">Interest Rate (% p.a.)</label>
+              <input type="text" id="input-rate-val" class="calc-val-input" inputmode="decimal" value="8.5%" oninput="parseRateInput(this.value)" onblur="blurRateInput(this.value)" aria-label="Interest Rate Percentage per Annum">
+            </div>
+            <input type="range" id="slider-rate" class="veebee-slider" min="1.0" max="30.0" step="0.1" value="8.5" aria-label="Interest Rate Slider" oninput="syncRateSlider(this.value)">
+            <div class="slider-scale">
+              <span>1%</span>
+              <span>8.5%</span>
+              <span>15%</span>
+              <span>30%</span>
+            </div>
+          </div>
+
+          <!-- Loan Tenure -->
+          <div class="slider-group" style="margin-bottom: 0;">
+            <div class="slider-header">
+              <label for="input-tenure-val">Loan Tenure (Years)</label>
+              <input type="text" id="input-tenure-val" class="calc-val-input" inputmode="decimal" value="20 Yrs" oninput="parseTenureInput(this.value)" onblur="blurTenureInput(this.value)" aria-label="Loan Tenure in Years">
+            </div>
+            <input type="range" id="slider-tenure" class="veebee-slider" min="1" max="30" step="1" value="20" aria-label="Loan Tenure Slider" oninput="syncTenureSlider(this.value)">
+            <div class="slider-scale">
+              <span>1 Yr</span>
+              <span>10 Yrs</span>
+              <span>20 Yrs</span>
+              <span>30 Yrs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Column -->
+        <div class="calc-result-box" aria-live="polite">
+          <div class="calc-result-eyebrow">Monthly Equated Installment (EMI)</div>
+          <div class="calc-result-emi" id="res-emi">₹ 21,696</div>
+
+          <div class="calc-breakdown-grid">
+            <div class="cb-item">
+              <span>Principal Amount</span>
+              <strong id="res-principal">₹ 25,00,000</strong>
+            </div>
+            <div class="cb-item">
+              <span>Total Interest Payable</span>
+              <strong id="res-interest">₹ 27,06,939</strong>
+            </div>
+            <div class="cb-item">
+              <span>Total Amount (P + I)</span>
+              <strong id="res-total">₹ 52,06,939</strong>
+            </div>
+            <div class="cb-item">
+              <span>Interest Share</span>
+              <strong id="res-share">52.0% of total</strong>
+            </div>
+          </div>
+
+          <!-- Visual Ratio Bar -->
+          <div class="progress-ratio-bar" aria-hidden="true">
+            <div class="ratio-principal" id="bar-principal" style="width: 48.0%;"></div>
+            <div class="ratio-interest" id="bar-interest" style="width: 52.0%;"></div>
+          </div>
+          <div class="ratio-legend">
+            <span id="legend-principal">● Principal (48.0%)</span>
+            <span id="legend-interest">● Interest (52.0%)</span>
+          </div>
+
+          <div class="calc-disclaimer-note">
+            Calculations use standard reducing balance compounding. Actual bank EMI may vary slightly due to processing fees, broken period interest, or rounding conventions.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Math Explanation & Worked Example Section -->
+    <section class="section-block" style="padding-top: 2.5rem;">
+      <div class="section-header" style="text-align: left; margin-bottom: 1.25rem;">
+        <span class="section-eyebrow">Mathematical Formula</span>
+        <h2 class="section-title" style="font-size: 1.85rem;">How Loan EMI Is Calculated</h2>
+      </div>
+
+      <div class="worked-example-card">
+        <p style="font-size: 0.98rem; line-height: 1.7; color: var(--text-dark);">
+          An Equated Monthly Installment (EMI) is a fixed payment amount made by a borrower to a lender at a specified date each calendar month. EMIs apply to both interest and principal each month so that over a specified number of years, the loan is fully paid off.
+        </p>
+        <p style="font-size: 0.98rem; line-height: 1.7; color: var(--text-dark);">
+          In India, banks and housing finance corporations (HFCs) calculate loan EMIs using the standard reducing-balance annuity formula:
+        </p>
+
+        <div class="formula-display">
+          EMI = [P × r × (1 + r)^n] / [(1 + r)^n - 1]
+        </div>
+
+        <ul style="margin: 1rem 0 1.5rem 1.25rem; font-size: 0.94rem; color: var(--text-muted); line-height: 1.8;">
+          <li><strong>P (Principal):</strong> The total loan amount borrowed from the bank.</li>
+          <li><strong>r (Monthly Interest Rate):</strong> The annual interest rate divided by 12 months and divided by 100 (e.g. 8.5% annual rate = 8.5 / 1200 = 0.0070833).</li>
+          <li><strong>n (Tenure in Months):</strong> The loan repayment period in years multiplied by 12 (e.g. 20 years = 240 months).</li>
+        </ul>
+
+        <h3 style="font-size: 1.2rem; color: var(--brand-navy); margin-top: 1.5rem; margin-bottom: 0.75rem;">Step-by-Step Worked Example (Using Initial Values)</h3>
+        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-dark);">
+          Let us calculate the EMI for a Home Loan of <strong>₹25,00,000</strong> at an interest rate of <strong>8.5% p.a.</strong> for a tenure of <strong>20 years (240 months)</strong>:
+        </p>
+        <ol style="margin: 0.75rem 0 1rem 1.25rem; font-size: 0.94rem; color: var(--text-muted); line-height: 1.8;">
+          <li>Monthly interest rate: <code>r = 8.5 / 12 / 100 = 0.00708333</code></li>
+          <li>Compound factor: <code>(1 + r)^240 = (1.00708333)^240 ≈ 5.409395</code></li>
+          <li>Numerator: <code>25,00,000 × 0.00708333 × 5.409395 ≈ 95,790.62</code></li>
+          <li>Denominator: <code>5.409395 - 1 = 4.409395</code></li>
+          <li>EMI: <code>95,790.62 / 4.409395 = ₹21,695.59</code> (rounded to nearest rupee: <strong>₹21,696/month</strong>)</li>
+          <li>Total Repayment over 20 years: <code>21,695.59 × 240 = ₹52,06,939</code></li>
+          <li>Total Interest Paid: <code>₹52,06,939 - ₹25,00,000 = ₹27,06,939</code></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-block" style="padding-top: 1rem;">
+      <div class="section-header" style="text-align: left; margin-bottom: 1.25rem;">
+        <span class="section-eyebrow">Frequently Asked Questions</span>
+        <h2 class="section-title" style="font-size: 1.85rem;">Loan EMI &amp; Repayment FAQs</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>What happens to my EMI if my home loan interest rate changes?</span>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            On floating-rate home loans, when the benchmark rate (such as RBI Repo Rate) increases or decreases, lenders typically keep your monthly EMI constant and adjust your remaining tenure. However, you can also request the bank to keep the tenure unchanged and recalculate your monthly EMI amount instead.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>How much interest can I save by making annual pre-payments?</span>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            Even small prepayments made early in your loan tenure can save you lakhs of rupees in interest because prepayments directly reduce the principal balance. For example, paying just one extra EMI per year on a 20-year home loan can reduce your overall tenure by over 3 to 4 years.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>What is the difference between a flat interest rate and a reducing rate?</span>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            In a flat rate calculation, interest is charged on the full principal amount throughout the tenure, which leads to a significantly higher effective interest rate. In a reducing balance calculation (the standard used by reputable Indian banks), interest is charged only on the outstanding principal balance each month.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+            <span>Does this calculator track or store my financial inputs?</span>
+            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            No. Your inputs never leave your browser. The calculator operates purely on-device in your web browser with zero network transmission. For offline calculation and storing loan amortization comparisons on your device, use our native Android app.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Play App Promotion Banner -->
+    <div class="calc-app-cta-banner">
+      <div class="calc-app-cta-text">
+        <h3>Save calculations, export PDF reports and track loans in the app</h3>
+        <p>
+          Need full month-by-month amortization schedules, loan comparison tools, and offline goal tracking? Get <strong>VeeBee: Finance Calculator</strong> on Google Play — 64 Indian financial calculators with zero login required.
+        </p>
+      </div>
+      <div>
+        <a href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Demi_calculator_page" class="btn btn-primary" target="_blank" rel="noopener">
+          <svg class="btn-gp-icon" viewBox="0 0 500 500" width="18" height="18" aria-hidden="true">
+            <path d="M403.4 228.6L125.8 68.4c-18.7-10.8-38.8-1.5-38.8 20.1v323c0 21.6 20.1 30.9 38.8 20.1l277.6-160.2c18.7-10.8 18.7-32 0-42.8z" fill="#FFFFFF"/>
+          </svg>
+          <span>Get Free on Google Play</span>
+        </a>
+      </div>
+    </div>
+    </div>
+    <script>
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      const btn = document.getElementById('nav-toggle-btn');
+      if (menu) {
+        const isOpen = menu.classList.toggle('is-open');
+        if (btn) {
+          btn.classList.toggle('is-active', isOpen);
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+      }
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById('nav-links');
+      const btn = document.getElementById('nav-toggle-btn');
+      if (menu && menu.classList.contains('is-open')) {
+        menu.classList.remove('is-open');
+        if (btn) {
+          btn.classList.remove('is-active');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      }
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      if (!item) return;
+      const isOpen = item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('is-open');
+        const b = i.querySelector('.faq-trigger');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    let loanAmount = 2500000;
+    let interestRate = 8.5;
+    let tenureYears = 20;
+
+    function formatInr(val) {
+      return new Intl.NumberFormat('en-IN', {
+        style: 'currency',
+        currency: 'INR',
+        maximumFractionDigits: 0
+      }).format(Math.round(val));
+    }
+
+    function parseInr(val) {
+      if (val === null || val === undefined) return 0;
+      if (typeof val === 'number') return isNaN(val) ? 0 : val;
+      const cleaned = String(val).replace(/[^0-9.]/g, '');
+      if (!cleaned) return 0;
+      const num = parseFloat(cleaned);
+      return isNaN(num) ? 0 : num;
+    }
+
+    function parseAmountInput(val) {
+      loanAmount = Math.max(0, parseInr(val));
+      document.getElementById('slider-amount').value = Math.min(Math.max(loanAmount, 50000), 10000000);
+      calculateEmi();
+    }
+
+    function blurAmountInput(val) {
+      const parsed = parseInr(val);
+      loanAmount = Math.max(10000, Math.min(100000000, parsed || 2500000));
+      document.getElementById('input-amount-val').value = formatInr(loanAmount);
+      document.getElementById('slider-amount').value = Math.min(Math.max(loanAmount, 50000), 10000000);
+      calculateEmi();
+    }
+
+    function syncAmountSlider(val) {
+      loanAmount = parseFloat(val) || 0;
+      document.getElementById('input-amount-val').value = formatInr(loanAmount);
+      calculateEmi();
+    }
+
+    function parseRateInput(val) {
+      const parsed = parseInr(val);
+      if (parsed > 0) {
+        interestRate = Math.max(0.1, Math.min(30.0, parsed));
+        document.getElementById('slider-rate').value = interestRate;
+        calculateEmi();
+      }
+    }
+
+    function blurRateInput(val) {
+      const parsed = parseInr(val);
+      interestRate = Math.max(0.1, Math.min(30.0, parsed || 8.5));
+      document.getElementById('input-rate-val').value = interestRate.toFixed(1) + '%';
+      document.getElementById('slider-rate').value = interestRate;
+      calculateEmi();
+    }
+
+    function syncRateSlider(val) {
+      interestRate = parseFloat(val) || 0;
+      document.getElementById('input-rate-val').value = interestRate.toFixed(1) + '%';
+      calculateEmi();
+    }
+
+    function parseTenureInput(val) {
+      const parsed = Math.round(parseInr(val));
+      if (parsed > 0) {
+        tenureYears = Math.max(1, Math.min(30, parsed));
+        document.getElementById('slider-tenure').value = tenureYears;
+        calculateEmi();
+      }
+    }
+
+    function blurTenureInput(val) {
+      const parsed = Math.round(parseInr(val));
+      tenureYears = Math.max(1, Math.min(30, parsed || 20));
+      document.getElementById('input-tenure-val').value = tenureYears + ' Yrs';
+      document.getElementById('slider-tenure').value = tenureYears;
+      calculateEmi();
+    }
+
+    function syncTenureSlider(val) {
+      tenureYears = parseFloat(val) || 0;
+      document.getElementById('input-tenure-val').value = tenureYears + ' Yrs';
+      calculateEmi();
+    }
+
+    function calculateEmi() {
+      const p = loanAmount;
+      const rateAnnual = interestRate;
+      const years = tenureYears;
+
+      const r = rateAnnual / 12 / 100;
+      const n = years * 12;
+
+      let emi = 0;
+      if (p > 0 && n > 0) {
+        if (r === 0) {
+          emi = p / n;
+        } else {
+          const rFactor = Math.pow(1 + r, n);
+          emi = (p * r * rFactor) / (rFactor - 1);
+        }
+      }
+
+      const totalPayment = emi * n;
+      const totalInterest = Math.max(0, totalPayment - p);
+      const principalPct = totalPayment > 0 ? (p / totalPayment) * 100 : 100;
+      const interestPct = totalPayment > 0 ? (totalInterest / totalPayment) * 100 : 0;
+
+      document.getElementById('res-emi').textContent = formatInr(emi);
+      document.getElementById('res-principal').textContent = formatInr(p);
+      document.getElementById('res-interest').textContent = formatInr(totalInterest);
+      document.getElementById('res-total').textContent = formatInr(totalPayment);
+      document.getElementById('res-share').textContent = interestPct.toFixed(1) + '% of total';
+
+      document.getElementById('bar-principal').style.width = principalPct.toFixed(1) + '%';
+      document.getElementById('bar-interest').style.width = interestPct.toFixed(1) + '%';
+      document.getElementById('legend-principal').textContent = '● Principal (' + principalPct.toFixed(1) + '%)';
+      document.getElementById('legend-interest').textContent = '● Interest (' + interestPct.toFixed(1) + '%)';
+    }
+
+    function setPreset(p, r, t, chip) {
+      document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('is-active'));
+      chip.classList.add('is-active');
+      loanAmount = p;
+      interestRate = r;
+      tenureYears = t;
+      document.getElementById('slider-amount').value = Math.min(p, 10000000);
+      document.getElementById('input-amount-val').value = formatInr(p);
+      document.getElementById('slider-rate').value = r;
+      document.getElementById('input-rate-val').value = r.toFixed(1) + '%';
+      document.getElementById('slider-tenure').value = t;
+      document.getElementById('input-tenure-val').value = t + ' Yrs';
+      calculateEmi();
+    }
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', calculateEmi);
+  </script>
