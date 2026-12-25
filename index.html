@@ -1,420 +1,119 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#040817">
-  <title>VeeBee Code Apps | Crafted Android apps from Bengaluru</title>
-  <meta name="description" content="VeeBee Code Apps is an independent Android studio in Bengaluru. Finance Calculator with 65+ calculators, Tamilan Calendar 2027, and more apps coming soon. Try our free EMI, SIP and income tax calculators.">
-  <link rel="canonical" href="https://veebeecodes.me/">
-  <meta property="og:site_name" content="VeeBee Code Apps">
-  <meta property="og:title" content="VeeBee Code Apps | Crafted Android apps from Bengaluru">
-  <meta property="og:description" content="VeeBee Code Apps is an independent Android studio in Bengaluru. Finance Calculator with 65+ calculators, Tamilan Calendar 2027, and more apps coming soon. Try our free EMI, SIP and income tax calculators.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://veebeecodes.me/">
-  <meta property="og:image" content="https://veebeecodes.me/assets/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VeeBee Code Apps | Crafted Android apps from Bengaluru">
-  <meta name="twitter:description" content="VeeBee Code Apps is an independent Android studio in Bengaluru. Finance Calculator with 65+ calculators, Tamilan Calendar 2027, and more apps coming soon. Try our free EMI, SIP and income tax calculators.">
-  <meta name="twitter:image" content="https://veebeecodes.me/assets/og-image.png">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "VeeBee Code Apps",
-    "url": "https://veebeecodes.me/",
-    "logo": "https://veebeecodes.me/assets/logo-full.png",
-    "email": "contact@veebeecodes.me",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bengaluru",
-      "addressRegion": "Karnataka",
-      "addressCountry": "IN"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/company/veebeecodes/",
-      "https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "VeeBee: Finance Calculator",
-    "operatingSystem": "Android",
-    "applicationCategory": "FinanceApplication",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.veebee.fincalc",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "INR"
-    },
-    "description": "65+ calculators for EMI, SIP, income tax (FY 2026-27), PPF, FD, net worth, goals and more. No account required."
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Tamilan Calendar 2027",
-    "operatingSystem": "Android",
-    "applicationCategory": "LifestyleApplication",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.veebee.tamcal",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "INR"
-    },
-    "description": "Tamil daily calendar and panchangam with Nalla Neram, Rahu Kalam, festivals, rasi palan, marriage matching and devotional audio, in Tamil and English."
-  }
-]
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VeeBee Code Apps | Android apps made in Bengaluru</title>
+<meta name="description" content="An Android studio in Bengaluru. Tamil, Telugu, Kannada and Hindi calendars for 2027, a Finance Calculator with 74 tools, and VeeBee Player. Free EMI, SIP and income tax calculators.">
+<link rel="canonical" href="https://veebeecodes.me/">
+<meta name="theme-color" content="#040817">
+<meta property="og:site_name" content="VeeBee Code Apps">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VeeBee Code Apps | Android apps made in Bengaluru">
+<meta property="og:description" content="An Android studio in Bengaluru. Tamil, Telugu, Kannada and Hindi calendars for 2027, a Finance Calculator with 74 tools, and VeeBee Player. Free EMI, SIP and income tax calculators.">
+<meta property="og:url" content="https://veebeecodes.me/">
+<meta property="og:image" content="https://veebeecodes.me/assets/share/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VeeBee Code Apps: calendars, a finance calculator and a media player for Android">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&innerHeight>=520){d.classList.add("fx");if(!(window.CSS&&CSS.supports("animation-timeline","view()")))d.classList.add("fx-js")}})(document.documentElement)</script>
+<link rel="stylesheet" href="/vb.css">
+<style>@keyframes w0{0.00%{transform:translate3d(calc(var(--fan)*-0.50),1.42%,-35px) rotateZ(-2.5deg) rotateY(2.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}21.68%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}27.32%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}36.51%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}42.15%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}51.35%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}56.98%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}66.18%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}71.82%{transform:translate3d(calc(var(--step)*-3.294),48.00%,-450px) rotateZ(-18.0deg) rotateY(33.6deg);opacity:0}71.83%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}81.01%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}86.65%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}100.00%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}}@keyframes c0{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}7.00%{opacity:0;visibility:hidden;transform:translateY(34px)}12.00%{opacity:1;visibility:visible;transform:none}18.83%{opacity:1;visibility:visible;transform:none}21.63%{opacity:0;visibility:hidden;transform:translateY(-34px)}100.00%{opacity:0;visibility:hidden}}@keyframes g0{0.00%{transform:none}10.00%{transform:none}16.00%{transform:translate3d(0,54%,0)}20.83%{transform:translate3d(0,54%,0)}25.83%{transform:none}100.00%{transform:none}}@keyframes r0{0.00%{transform:none}10.00%{transform:none}16.00%{transform:translate3d(0,-54%,0)}20.83%{transform:translate3d(0,-54%,0)}25.83%{transform:none}100.00%{transform:none}}.wheel .phone:nth-child(1){--k:w0}.caps>li:nth-child(1){--k:c0}.wheel .phone:nth-child(1) .reed{--k:g0}.wheel .phone:nth-child(1) .ribs{--k:r0}@keyframes w1{0.00%{transform:translate3d(calc(var(--fan)*0.50),1.42%,-65px) rotateZ(2.5deg) rotateY(-2.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}21.68%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}27.32%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}36.51%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}42.15%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}51.35%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}56.98%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}66.18%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}71.82%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}81.01%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}86.65%{transform:translate3d(calc(var(--step)*-3.294),48.00%,-450px) rotateZ(-18.0deg) rotateY(33.6deg);opacity:0}86.66%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}100.00%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}}@keyframes c1{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}21.83%{opacity:0;visibility:hidden;transform:translateY(34px)}26.83%{opacity:1;visibility:visible;transform:none}33.67%{opacity:1;visibility:visible;transform:none}36.47%{opacity:0;visibility:hidden;transform:translateY(-34px)}100.00%{opacity:0;visibility:hidden}}@keyframes g1{0.00%{transform:none}24.83%{transform:none}30.83%{transform:translate3d(0,54%,0)}35.67%{transform:translate3d(0,54%,0)}40.67%{transform:none}100.00%{transform:none}}@keyframes r1{0.00%{transform:none}24.83%{transform:none}30.83%{transform:translate3d(0,-54%,0)}35.67%{transform:translate3d(0,-54%,0)}40.67%{transform:none}100.00%{transform:none}}.wheel .phone:nth-child(2){--k:w1}.caps>li:nth-child(2){--k:c1}.wheel .phone:nth-child(2) .reed{--k:g1}.wheel .phone:nth-child(2) .ribs{--k:r1}@keyframes w2{0.00%{transform:translate3d(calc(var(--fan)*1.50),9.16%,-135px) rotateZ(7.5deg) rotateY(-7.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}21.68%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}27.32%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}36.51%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}42.15%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}51.35%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}56.98%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}66.18%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}71.82%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}81.01%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}86.65%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}100.00%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}}@keyframes c2{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}36.67%{opacity:0;visibility:hidden;transform:translateY(34px)}41.67%{opacity:1;visibility:visible;transform:none}48.50%{opacity:1;visibility:visible;transform:none}51.30%{opacity:0;visibility:hidden;transform:translateY(-34px)}100.00%{opacity:0;visibility:hidden}}@keyframes g2{0.00%{transform:none}39.67%{transform:none}45.67%{transform:translate3d(0,54%,0)}50.50%{transform:translate3d(0,54%,0)}55.50%{transform:none}100.00%{transform:none}}@keyframes r2{0.00%{transform:none}39.67%{transform:none}45.67%{transform:translate3d(0,-54%,0)}50.50%{transform:translate3d(0,-54%,0)}55.50%{transform:none}100.00%{transform:none}}.wheel .phone:nth-child(3){--k:w2}.caps>li:nth-child(3){--k:c2}.wheel .phone:nth-child(3) .reed{--k:g2}.wheel .phone:nth-child(3) .ribs{--k:r2}@keyframes w3{0.00%{transform:translate3d(calc(var(--fan)*2.50),21.84%,-205px) rotateZ(12.5deg) rotateY(-12.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}21.68%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}27.32%{transform:translate3d(calc(var(--step)*-3.294),48.00%,-450px) rotateZ(-18.0deg) rotateY(33.6deg);opacity:0}27.33%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}36.51%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}42.15%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}51.35%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}56.98%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}66.18%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}71.82%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}81.01%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}86.65%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}100.00%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}}@keyframes c3{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}51.50%{opacity:0;visibility:hidden;transform:translateY(34px)}56.50%{opacity:1;visibility:visible;transform:none}63.33%{opacity:1;visibility:visible;transform:none}66.13%{opacity:0;visibility:hidden;transform:translateY(-34px)}100.00%{opacity:0;visibility:hidden}}@keyframes g3{0.00%{transform:none}54.50%{transform:none}60.50%{transform:translate3d(0,54%,0)}65.33%{transform:translate3d(0,54%,0)}70.33%{transform:none}100.00%{transform:none}}@keyframes r3{0.00%{transform:none}54.50%{transform:none}60.50%{transform:translate3d(0,-54%,0)}65.33%{transform:translate3d(0,-54%,0)}70.33%{transform:none}100.00%{transform:none}}.wheel .phone:nth-child(4){--k:w3}.caps>li:nth-child(4){--k:c3}.wheel .phone:nth-child(4) .reed{--k:g3}.wheel .phone:nth-child(4) .ribs{--k:r3}@keyframes w4{0.00%{transform:translate3d(calc(var(--fan)*-2.50),21.84%,-175px) rotateZ(-12.5deg) rotateY(12.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}21.68%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}27.32%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}36.51%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}42.15%{transform:translate3d(calc(var(--step)*-3.294),48.00%,-450px) rotateZ(-18.0deg) rotateY(33.6deg);opacity:0}42.16%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}51.35%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}56.98%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}66.18%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}71.82%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}81.01%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}86.65%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}100.00%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}}@keyframes c4{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}66.33%{opacity:0;visibility:hidden;transform:translateY(34px)}71.33%{opacity:1;visibility:visible;transform:none}78.17%{opacity:1;visibility:visible;transform:none}80.97%{opacity:0;visibility:hidden;transform:translateY(-34px)}100.00%{opacity:0;visibility:hidden}}@keyframes g4{0.00%{transform:none}69.33%{transform:none}75.33%{transform:translate3d(0,54%,0)}80.17%{transform:translate3d(0,54%,0)}85.17%{transform:none}100.00%{transform:none}}@keyframes r4{0.00%{transform:none}69.33%{transform:none}75.33%{transform:translate3d(0,-54%,0)}80.17%{transform:translate3d(0,-54%,0)}85.17%{transform:none}100.00%{transform:none}}.wheel .phone:nth-child(5){--k:w4}.caps>li:nth-child(5){--k:c4}.wheel .phone:nth-child(5) .reed{--k:g4}.wheel .phone:nth-child(5) .ribs{--k:r4}@keyframes w5{0.00%{transform:translate3d(calc(var(--fan)*-1.50),9.16%,-105px) rotateZ(-7.5deg) rotateY(7.5deg);opacity:1}11.00%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}21.68%{transform:translate3d(calc(var(--step)*-1.000),6.00%,-150px) rotateZ(-4.5deg) rotateY(21.0deg);opacity:1}27.32%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}36.51%{transform:translate3d(calc(var(--step)*-1.815),16.97%,-300px) rotateZ(-9.0deg) rotateY(33.6deg);opacity:1}42.15%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}51.35%{transform:translate3d(calc(var(--step)*-2.572),31.18%,-450px) rotateZ(-13.5deg) rotateY(33.6deg);opacity:0}56.98%{transform:translate3d(calc(var(--step)*-3.294),48.00%,-450px) rotateZ(-18.0deg) rotateY(33.6deg);opacity:0}56.99%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}66.18%{transform:translate3d(calc(var(--step)*1.815),16.97%,-300px) rotateZ(9.0deg) rotateY(-33.6deg);opacity:1}71.82%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}81.01%{transform:translate3d(calc(var(--step)*1.000),6.00%,-150px) rotateZ(4.5deg) rotateY(-21.0deg);opacity:1}86.65%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}100.00%{transform:translate3d(calc(var(--step)*0.000),0.00%,0px) rotateZ(0.0deg) rotateY(0.0deg);opacity:1}}@keyframes c5{0.00%{opacity:0;visibility:hidden;transform:translateY(34px)}81.17%{opacity:0;visibility:hidden;transform:translateY(34px)}86.17%{opacity:1;visibility:visible;transform:none}100.00%{opacity:1;visibility:visible;transform:none}}@keyframes g5{0.00%{transform:none}84.17%{transform:none}90.17%{transform:translate3d(0,54%,0)}100.00%{transform:translate3d(0,54%,0)}100.00%{transform:translate3d(0,54%,0)}}@keyframes r5{0.00%{transform:none}84.17%{transform:none}90.17%{transform:translate3d(0,-54%,0)}100.00%{transform:translate3d(0,-54%,0)}100.00%{transform:translate3d(0,-54%,0)}}.wheel .phone:nth-child(6){--k:w5}.caps>li:nth-child(6){--k:c5}.wheel .phone:nth-child(6) .reed{--k:g5}.wheel .phone:nth-child(6) .ribs{--k:r5}@keyframes wh{0.00%{transform:translate3d(0,var(--lo),0) scale(var(--sm))}11.00%{transform:none}100.00%{transform:none}}@keyframes h1{0.00%{opacity:1;visibility:visible;transform:none}6.82%{opacity:0;visibility:hidden;transform:translateY(-60px) scale(.96)}100.00%{opacity:0;visibility:hidden}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/","logo":"https://veebeecodes.me/assets/logo-full.png","email":"contact@veebeecodes.me","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/company/veebeecodes/","https://www.youtube.com/@veebeecodeapps","https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Apps by VeeBee Code Apps","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Finance Calculator","operatingSystem":"Android","applicationCategory":"FinanceApplication","description":"EMI, SIP, income tax, PPF, FD, gold, net worth and goals. Type a few numbers and see the answer, the chart and the year-by-year schedule.","image":"https://veebeecodes.me/assets/apps/finance-calculator/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/finance-calculator.html","installUrl":"https://play.google.com/store/apps/details?id=com.veebee.fincalc","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Tamilan Calendar 2027","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"A complete Tamil calendar for every day of the year, in Tamil and English.","image":"https://veebeecodes.me/assets/apps/tamilan-calendar/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/tamilan-calendar.html","installUrl":"https://play.google.com/store/apps/details?id=com.veebee.tamcal","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Telugu Calendar 2027","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"A complete Telugu calendar and panchangam for every day of the year, in Telugu and English.","image":"https://veebeecodes.me/assets/apps/telugu-calendar/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/telugu-calendar.html","installUrl":"https://play.google.com/store/apps/details?id=com.veebee.telcal","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Kannada Calendar 2027","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"A complete Kannada calendar and panchanga for every day of the year, in Kannada and English.","image":"https://veebeecodes.me/assets/apps/kannada-calendar/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/kannada-calendar.html","installUrl":"https://play.google.com/store/apps/details?id=com.veebee.kancal","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Hindi Calendar 2027","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"A complete Hindi calendar and panchang for every day of the year, in Hindi and English.","image":"https://veebeecodes.me/assets/apps/hindi-calendar/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/hindi-calendar.html"}},{"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"VeeBee Player","operatingSystem":"Android","applicationCategory":"MultimediaApplication","description":"One player for the videos and songs already on your phone, and for the TV playlists you add yourself. It comes with no channels and no content of its own.","image":"https://veebeecodes.me/assets/apps/veebee-player/icon.webp","author":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"},"url":"https://veebeecodes.me/veebee-player.html"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are VeeBee apps free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our apps are free and supported by ads. Finance Calculator also has a one-time Pro purchase that removes ads and lifts its saving limits."}},{"@type":"Question","name":"Which calendar languages can I get?","acceptedAnswer":{"@type":"Answer","text":"Tamil, Telugu and Kannada are on Google Play today. Hindi is coming soon. Each one follows its own calendar, festivals and good times."}},{"@type":"Question","name":"Do I need to create an account?","acceptedAnswer":{"@type":"Answer","text":"No. Finance Calculator and our calendars have no sign-up and no login."}},{"@type":"Question","name":"Does VeeBee offer loans, investments or financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. Finance Calculator and the calculators on this site are for planning only. Please speak to a qualified advisor before you make a financial decision."}},{"@type":"Question","name":"How do I report a problem or suggest a feature?","acceptedAnswer":{"@type":"Answer","text":"Write to contact@veebeecodes.me. We read every message."}}]}</script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div></div>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="nav">
-    <div class="wrap bar">
-      <a class="brand" href="/" aria-label="VeeBee Code Apps home"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
-      <nav class="links" id="site-links" aria-label="Main">
-        <a href="/#apps">Apps</a>
-        <a href="/#soon">Coming soon</a>
-        <a href="/#tools">Tools</a>
-        <a href="/#studio">Studio</a>
-      </nav>
-      <a class="btn btn-primary btn-sm" data-magnetic href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dnav">Get the apps</a>
-      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-links"><span></span><span></span><span></span></button>
-    </div>
-  </header>
-  <main id="main">
-<!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="wrap grid2">
-        <div class="copy">
-          <span class="eyebrow glass" data-reveal><span class="pulse"></span>Independent Android studio · Bengaluru</span>
-          <h1 class="display" data-reveal style="--d:.08s">Everyday apps,<br><span class="grad">crafted with care.</span></h1>
-          <p class="lead" data-reveal style="--d:.16s">We build focused Android apps for real life: calendars rooted in tradition, finance tools that do the maths for you, and a media player for everything you watch.</p>
-          <div class="ctas" data-reveal style="--d:.24s">
-            <a class="btn btn-primary" data-magnetic href="#apps">Explore our apps
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="btn btn-ghost" data-magnetic href="#tools">Try a calculator</a>
-          </div>
-          <div class="proof" data-reveal style="--d:.32s">
-            <span class="icons"><img src="assets/img/icon-fincalc.webp" alt="" width="34" height="34"><img src="assets/img/icon-tamilan.webp" alt="" width="34" height="34"><img src="assets/img/icon-player.webp" alt="" width="34" height="34"></span>
-            <span>2 apps live on Google Play · more on the way</span>
-          </div>
-        </div>
-
-        <div class="stage" aria-hidden="true" data-reveal style="--d:.2s">
-          <div class="halo"></div>
-          <div class="tilt">
-            <div class="phone p1"><img src="assets/img/shot-tamilan-dark.webp" alt="" width="440" height="950"></div>
-            <div class="phone p2"><img src="assets/img/shot-fincalc-home.webp" alt="" width="439" height="920"></div>
-            <div class="chip-float glass c1"><img src="assets/img/icon-tamilan.webp" alt=""><span><strong>Nalla Neram</strong>10:45 – 11:45 AM</span></div>
-            <div class="chip-float glass c2"><img src="assets/img/icon-fincalc.webp" alt=""><span><strong>Monthly EMI</strong><span class="num">₹21,696</span></span></div>
-            <div class="chip-float glass c3"><img src="assets/img/icon-player.webp" alt=""><span><strong>VeeBee Player</strong>Coming soon</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="marquee" aria-hidden="true">
-        <div class="track">
-          <span>Daily Panchangam</span><span>Loan EMI</span><span>Nalla Neram</span><span>SIP Growth</span><span>Rahu Kalam</span><span>Income Tax FY 2026-27</span><span>Rasi Palan</span><span>Net Worth</span><span>Live TV</span><span>Marriage Matching</span><span>Goal Planner</span><span>Music &amp; Video</span>
-          <span>Daily Panchangam</span><span>Loan EMI</span><span>Nalla Neram</span><span>SIP Growth</span><span>Rahu Kalam</span><span>Income Tax FY 2026-27</span><span>Rasi Palan</span><span>Net Worth</span><span>Live TV</span><span>Marriage Matching</span><span>Goal Planner</span><span>Music &amp; Video</span>
-        </div>
-      </div>
-
-      <div class="wrap">
-        <div class="stats glass" data-reveal>
-          <div class="stat"><span class="v" data-count="2">2</span><span class="l">Apps live on Google Play</span></div>
-          <div class="stat"><span class="v" data-count="65" data-suffix="+">65+</span><span class="l">Finance calculators</span></div>
-          <div class="stat"><span class="v" data-count="5">5</span><span class="l">Calendar languages planned</span></div>
-          <div class="stat"><span class="v" data-count="0">0</span><span class="l">Sign-ups needed</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LIVE APPS ============ -->
-    <section class="section" id="apps">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">Live on Google Play</span>
-          <h2 class="h2">Apps people use every day. <span class="soft">Built to feel effortless.</span></h2>
-        </div>
-
-        <div class="apps">
-          <article class="app glass lit" id="finance-calculator" data-reveal>
-            <div class="app-copy">
-              <span class="tag live">Live · Worldwide</span>
-              <div class="app-id">
-                <img src="assets/img/icon-fincalc.webp" alt="Finance Calculator icon" width="68" height="68">
-                <div><h3>Finance Calculator</h3><p>VeeBee: Finance Calculator</p></div>
-              </div>
-              <p class="app-desc">Every money question, answered in seconds. Loans, investments, tax, retirement and goals, with clear charts and no account to create.</p>
-              <ul class="feat">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>65+ calculators in 12 categories</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Income tax FY 2026-27, new vs old</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Net worth tracker and goals</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Save, compare and export results</li>
-              </ul>
-              <div class="app-actions">
-                <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_apps" rel="noopener">
-                  <svg viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg>
-                  <span><small>Get it on</small><strong>Google Play</strong></span>
-                </a>
-                <a class="btn btn-ghost btn-sm" href="#tools">Try it on the web</a>
-              </div>
-            </div>
-            <div class="app-art" aria-hidden="true">
-              <div class="glow" style="background:radial-gradient(circle,#2457FF,transparent 70%)"></div>
-              <div class="phone"><img src="assets/img/shot-fincalc-home.webp" alt="" width="439" height="920" loading="lazy"></div>
-              <div class="phone"><img src="assets/img/shot-fincalc-tax.webp" alt="" width="421" height="920" loading="lazy"></div>
-            </div>
-          </article>
-
-          <article class="app flip glass lit" id="tamilan-calendar" data-reveal>
-            <div class="app-copy">
-              <span class="tag live">Live · India</span>
-              <div class="app-id">
-                <img src="assets/img/icon-tamilan.webp" alt="Tamilan Calendar icon" width="68" height="68">
-                <div><h3>Tamilan Calendar 2027</h3><p>தமிழன் நாள்காட்டி</p></div>
-              </div>
-              <p class="app-desc">The Tamil daily sheet calendar, reimagined for your phone. Today's panchangam, good times and festivals at a glance, in Tamil or English.</p>
-              <ul class="feat">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Nalla Neram, Rahu Kalam, Gowri</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Festivals, holidays and viratham days</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Rasi palan and planet transits</li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Marriage matching and devotional audio</li>
-              </ul>
-              <div class="app-actions">
-                <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.veebee.tamcal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_apps" rel="noopener">
-                  <svg viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg>
-                  <span><small>Get it on</small><strong>Google Play</strong></span>
-                </a>
-                <span class="note">Available in India</span>
-              </div>
-            </div>
-            <div class="app-art" aria-hidden="true">
-              <div class="glow" style="background:radial-gradient(circle,#B8761C,transparent 70%)"></div>
-              <div class="phone"><img src="assets/img/shot-tamilan-light.webp" alt="" width="440" height="950" loading="lazy"></div>
-              <div class="phone"><img src="assets/img/shot-tamilan-dark.webp" alt="" width="440" height="950" loading="lazy"></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ COMING SOON ============ -->
-    <section class="section" id="soon">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">In the studio</span>
-          <h2 class="h2">What we're building next.</h2>
-        </div>
-        <div class="soon-grid">
-          <article class="soon-card glass lit" data-reveal>
-            <span class="tag soon">In development</span>
-            <div class="app-id">
-              <img src="assets/img/icon-player.webp" alt="VeeBee Player icon" width="60" height="60">
-              <div><h3>VeeBee Player</h3><p>Live TV · Video · Music</p></div>
-            </div>
-            <p>One player for everything you watch and listen to. Add your own live TV playlists, play local videos and music, and keep watching in picture-in-picture.</p>
-            <div class="pills"><span class="pill">Your M3U playlists</span><span class="pill">Local video</span><span class="pill">Music library</span><span class="pill">Picture-in-picture</span><span class="pill">Recording</span><span class="pill">Subtitles</span></div>
-          </article>
-
-          <article class="soon-card glass lit" data-reveal style="--d:.1s">
-            <span class="tag soon">Rolling out in 2027</span>
-            <div class="app-id">
-              <img src="assets/img/icon-tamilan.webp" alt="" width="60" height="60">
-              <div><h3>Calendar editions</h3><p>One calendar, many languages</p></div>
-            </div>
-            <p>Tamilan Calendar is growing into a family. Each edition follows its own region's calendar, festivals and traditions, written natively for its readers.</p>
-            <div class="langs">
-              <div class="lang glass done"><span class="script">தமிழ்</span><span class="name">Tamil</span><span class="state">Live</span></div>
-              <div class="lang glass"><span class="script">తెలుగు</span><span class="name">Telugu</span><span class="state">Next</span></div>
-              <div class="lang glass"><span class="script">ಕನ್ನಡ</span><span class="name">Kannada</span><span class="state">Planned</span></div>
-              <div class="lang glass"><span class="script">മലയാളം</span><span class="name">Malayalam</span><span class="state">Planned</span></div>
-              <div class="lang glass"><span class="script">हिन्दी</span><span class="name">Hindi</span><span class="state">Planned</span></div>
-            </div>
-            <div class="timeline" aria-hidden="true"><i></i></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ TOOLS ============ -->
-    <section class="section" id="tools">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">Free web tools</span>
-          <h2 class="h2">Quick answers, right here. <span class="soft">No download needed.</span></h2>
-        </div>
-        <div class="tools">
-          <div class="calc glass lit" data-calc data-reveal>
-            <div class="tabs" role="tablist" aria-label="Calculator type">
-              <span class="ind" aria-hidden="true"></span>
-              <button role="tab" aria-selected="true" data-mode="emi">Loan EMI</button>
-              <button role="tab" aria-selected="false" data-mode="sip">SIP</button>
-            </div>
-            <div class="calc-body">
-              <div class="fields"></div>
-              <div class="result" aria-live="polite">
-                <div class="donut-wrap">
-                  <div class="donut"></div>
-                  <div class="center"><small data-head-label>Monthly EMI</small><strong data-head>–</strong></div>
-                </div>
-                <div class="legend">
-                  <div><span><i style="background:var(--blue)"></i><span data-a-label>Principal</span></span><b data-a>–</b></div>
-                  <div><span><i style="background:var(--cyan)"></i><span data-b-label>Total interest</span></span><b data-b>–</b></div>
-                  <div><span><i style="background:transparent"></i><span data-t-label>Total payable</span></span><b data-t>–</b></div>
-                </div>
-              </div>
-            </div>
-            <div class="calc-foot">
-              <span>Estimates for planning only. Not financial advice.</span>
-              <a class="btn btn-ghost btn-sm" data-full href="emi-calculator.html"><span>Open full EMI calculator</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-          </div>
-
-          <div class="tool-links">
-            <a class="tool-link glass lit" href="emi-calculator.html" data-reveal style="--d:.05s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg></span>
-              <span><strong>EMI calculator</strong><span>Home, car and personal loans</span></span>
-              <span class="arr">→</span>
-            </a>
-            <a class="tool-link glass lit" href="sip-calculator.html" data-reveal style="--d:.1s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
-              <span><strong>SIP calculator</strong><span>Mutual fund wealth growth</span></span>
-              <span class="arr">→</span>
-            </a>
-            <a class="tool-link glass lit" href="income-tax-calculator-fy-2026-27.html" data-reveal style="--d:.15s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/></svg></span>
-              <span><strong>Income tax FY 2026-27</strong><span>New vs old regime</span></span>
-              <span class="arr">→</span>
-            </a>
-            <div class="tool-more glass" data-reveal style="--d:.2s">
-              <p>Need more? The Finance Calculator app has 65+ tools, from PPF and FD to retirement and goal planning.</p>
-              <a class="btn btn-primary btn-sm" data-magnetic href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_tools" rel="noopener">Get the app</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ STUDIO ============ -->
-    <section class="section" id="studio">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="kicker">How we build</span>
-          <h2 class="h2">Small studio. <span class="soft">High standards.</span></h2>
-          <p class="lead">VeeBee Code Apps is an independent studio in Bengaluru. Every app is designed, built and tested in-house, one careful detail at a time.</p>
-        </div>
-        <div class="principles">
-          <div class="pr glass lit" data-reveal>
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="m3 3 18 18"/></svg></span>
-            <h3>No sign-up walls</h3>
-            <p>Open the app and start. No accounts, phone numbers or forms before you can use it.</p>
-          </div>
-          <div class="pr glass lit" data-reveal style="--d:.08s">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <h3>Your data stays yours</h3>
-            <p>What you save in our apps stays on your phone. No accounts, no profiles, no surprises.</p>
-          </div>
-          <div class="pr glass lit" data-reveal style="--d:.16s">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-            <h3>Fast and native</h3>
-            <p>Built natively for Android with Kotlin and Jetpack Compose. Smooth, light and kind to your battery.</p>
-          </div>
-          <div class="pr glass lit" data-reveal style="--d:.24s">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
-            <h3>Made for India</h3>
-            <p>Indian languages, calendars and money matters, done properly. And useful wherever you are.</p>
-          </div>
-        </div>
-
-        <div class="cta glass" data-reveal>
-          <div class="bgfx" aria-hidden="true"></div>
-          <span class="kicker">Stay in the loop</span>
-          <h2 class="h2">Be first to try what's next.</h2>
-          <p class="lead">Follow VeeBee Code Apps on Google Play to hear about new launches, or write to us. We read every message.</p>
-          <div class="row">
-            <a class="btn btn-primary" data-magnetic href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_cta" rel="noopener">See all our apps</a>
-            <a class="btn btn-ghost" data-magnetic href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
-      <div class="wrap">
-        <div class="section-head center" data-reveal>
-          <span class="kicker">Questions</span>
-          <h2 class="h2">Good to know.</h2>
-        </div>
-        <div class="faq">
-          <details class="glass" data-reveal><summary>Are VeeBee apps free?</summary><p>Yes. Our apps are free to download and supported by ads. Some apps offer an optional one-time upgrade that removes ads and unlocks extra features.</p></details>
-          <details class="glass" data-reveal><summary>Do I need to create an account?</summary><p>No. None of our apps ask you to sign up or log in. What you save stays on your device.</p></details>
-          <details class="glass" data-reveal><summary>Does VeeBee offer loans, investments or financial advice?</summary><p>No. Finance Calculator and our web tools are calculation and planning utilities only. Please speak to a qualified advisor before making financial decisions.</p></details>
-          <details class="glass" data-reveal><summary>Which calendar languages are coming?</summary><p>Tamil is live today. Telugu is next, followed by Kannada, Malayalam and Hindi. Each edition follows its own region's calendar and festivals.</p></details>
-          <details class="glass" data-reveal><summary>How do I report a problem or suggest a feature?</summary><p>Email us at <a href="mailto:contact@veebeecodes.me" style="color:#9DBBFF">contact@veebeecodes.me</a>. You can also use the feedback option inside each app.</p></details>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="wrap">
-      <div class="cols">
-        <div class="about">
-          <a class="brand" href="/"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
-          <p>An independent Android studio in Bengaluru, India. We make focused, well-crafted apps for everyday life.</p>
-          <div class="social">
-            <a href="mailto:contact@veebeecodes.me" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-            <a href="https://www.linkedin.com/company/veebeecodes/" aria-label="LinkedIn" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13v5.43h-4v-4.81c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.89h-4v-11Z"/></svg></a>
-            <a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps" aria-label="Google Play" rel="noopener"><img src="assets/img/play-white.webp" alt="" width="18" height="18" style="width:18px;height:auto"></a>
-          </div>
-        </div>
-        <div>
-          <h4>Apps</h4>
-          <ul>
-            <li><a href="/#finance-calculator">Finance Calculator</a></li>
-            <li><a href="/#tamilan-calendar">Tamilan Calendar</a></li>
-            <li><a href="/#soon">VeeBee Player <span style="color:var(--dim)">· soon</span></a></li>
-            <li><a href="/#soon">Calendar editions <span style="color:var(--dim)">· soon</span></a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Tools</h4>
-          <ul>
-            <li><a href="emi-calculator.html">EMI calculator</a></li>
-            <li><a href="sip-calculator.html">SIP calculator</a></li>
-            <li><a href="income-tax-calculator-fy-2026-27.html">Income tax FY 2026-27</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Studio</h4>
-          <ul>
-            <li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li>
-            <li><a href="privacy.html">Privacy policy</a></li>
-            <li><a href="terms.html">Terms of service</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="wordmark" aria-hidden="true">VeeBee</div>
-      <div class="base">
-        <span>© <span data-year>2026</span> VeeBee Code Apps · Bengaluru, India</span>
-        <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
-      </div>
-    </div>
-  </footer>
-  <script src="site.js" defer></script>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="bar">
+<a class="brand" href="/" aria-label="VeeBee Code Apps, home"><img src="/assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span>VeeBee Code Apps</span></a>
+<nav id="menu" aria-label="Main"><a href="/#apps">Apps</a><a href="/#calendars">Calendars</a><a href="/#tools">Calculators</a><a href="/#studio">Studio</a></nav>
+<a class="btn small" href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dnav" rel="noopener">Google Play</a>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</div></header>
+<section class="hero scene" data-colors="#19C592,#FF4B4B,#2FCB6B,#FFC928,#B870FF,#4C9BFF" data-rest="#1F5BFF,#7A3DFF" style="--n:6"><div class="pin">
+<canvas class="glassfield" aria-hidden="true"></canvas>
+<div class="hero-copy"><h1><span>Apps for</span> <span>everyday</span> <span>India</span></h1>
+<p>Calendars in four languages, 74 money calculators and a player for your own music and videos. Made in Bengaluru.</p>
+<p class="cta"><a class="btn solid" href="#apps">See the apps</a><a class="btn" href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhero" rel="noopener">Google Play</a></p></div>
+<div class="wheel" aria-hidden="true"><div class="phone " style="--ar:586/1204;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/finance-calculator/sip-sm.webp" srcset="/assets/apps/finance-calculator/sip-sm.webp 360w, /assets/apps/finance-calculator/sip-md.webp 480w, /assets/apps/finance-calculator/sip.webp 608w" sizes="(max-width:760px) 60vw, 330px" width="608" height="1264" alt="SIP calculation showing an estimated wealth of ₹49,98,152" fetchpriority="high" decoding="async"></div></div><div class="lifts " style="aspect-ratio:608/1264"><img class="lift z2" src="/assets/apps/finance-calculator/card-sip-card.webp" alt="" width="720" height="144" loading="lazy" decoding="async" style="left:49.92%;top:60.53%;width:163.75%;--r:-2deg;--in:0.0%"></div></div><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/tamilan-calendar/home-sm.webp" srcset="/assets/apps/tamilan-calendar/home-sm.webp 360w, /assets/apps/tamilan-calendar/home-md.webp 480w, /assets/apps/tamilan-calendar/home.webp 640w" sizes="120px" width="640" height="1422" alt="Tamilan Calendar home screen for Thai Pongal, 15 January 2027"  data-sizes="(max-width:760px) 60vw, 330px" decoding="async"></div></div></div><div class="phone " style="--ar:640/1246;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/telugu-calendar/home-sm.webp" srcset="/assets/apps/telugu-calendar/home-sm.webp 360w, /assets/apps/telugu-calendar/home-md.webp 480w, /assets/apps/telugu-calendar/home.webp 640w" sizes="120px" width="640" height="1246" alt="Telugu Calendar home screen, half in light mode and half in dark mode, with the home-screen widget"  data-sizes="(max-width:760px) 60vw, 330px" decoding="async"></div></div><div class="lifts " style="aspect-ratio:640/1246"><img class="lift z1" src="/assets/apps/telugu-calendar/cut-fest2.webp" alt="" width="562" height="178" loading="lazy" decoding="async" style="left:82%;top:21.5%;width:89.6%;--r:0deg;--in:-9.6%"><img class="lift z2" src="/assets/apps/telugu-calendar/cut-dial.webp" alt="" width="693" height="693" loading="lazy" decoding="async" style="left:74%;top:79%;width:91.84%;--r:0deg;--in:-7.2%"></div></div><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/kannada-calendar/muhurta-sm.webp" srcset="/assets/apps/kannada-calendar/muhurta-sm.webp 360w, /assets/apps/kannada-calendar/muhurta-md.webp 480w, /assets/apps/kannada-calendar/muhurta.webp 640w" sizes="120px" width="640" height="1422" alt="Kannada Calendar muhurta days for weddings, May 2027"  data-sizes="(max-width:760px) 60vw, 330px" decoding="async"></div></div></div><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/hindi-calendar/home-sm.webp" srcset="/assets/apps/hindi-calendar/home-sm.webp 360w, /assets/apps/hindi-calendar/home-md.webp 480w, /assets/apps/hindi-calendar/home.webp 640w" sizes="120px" width="640" height="1422" alt="Hindi Calendar home screen for Makar Sankranti, 15 January 2027"  data-sizes="(max-width:760px) 60vw, 330px" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/hindi-calendar/home-sm.webp);--bs:46cqw 222.2cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div><div class="phone " style="--ar:580/1250;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/veebee-player/now-playing-sm.webp" srcset="/assets/apps/veebee-player/now-playing-sm.webp 360w, /assets/apps/veebee-player/now-playing-md.webp 480w, /assets/apps/veebee-player/now-playing.webp 580w" sizes="120px" width="580" height="1257" alt="VeeBee Player playing a song called Golden Hour"  data-sizes="(max-width:760px) 60vw, 330px" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/veebee-player/now-playing-sm.webp);--bs:46cqw 216.7cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div>
+<ul class="caps"><li style="--accent:#19C592;--light:#8FF0CF;--deep:#06264A"><span class="ic"><img src="/assets/apps/finance-calculator/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>Finance Calculator</h2><p>Every money calculator. One app.</p><span class="cap-row"><a class="get" href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhero_finance_calculator" rel="noopener" aria-label="Get Finance Calculator on Google Play">Get it on Google Play</a><a class="more" href="#finance-calculator">See the app</a></span></li><li style="--accent:#FF4B4B;--light:#FFB9A8;--deep:#4A0710"><span class="ic"><img src="/assets/apps/tamilan-calendar/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>Tamilan Calendar 2027</h2><p>Nalla Neram, every morning.</p><span class="cap-row"><a class="get" href="https://play.google.com/store/apps/details?id=com.veebee.tamcal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhero_tamilan_calendar" rel="noopener" aria-label="Get Tamilan Calendar 2027 on Google Play">Get it on Google Play</a><a class="more" href="#tamilan-calendar">See the app</a></span></li><li style="--accent:#2FCB6B;--light:#B0F2C4;--deep:#053A1D"><span class="ic"><img src="/assets/apps/telugu-calendar/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>Telugu Calendar 2027</h2><p>The panchangam, and a padyam a day.</p><span class="cap-row"><a class="get" href="https://play.google.com/store/apps/details?id=com.veebee.telcal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhero_telugu_calendar" rel="noopener" aria-label="Get Telugu Calendar 2027 on Google Play">Get it on Google Play</a><a class="more" href="#telugu-calendar">See the app</a></span></li><li style="--accent:#FFC928;--light:#FFE9A3;--deep:#463000"><span class="ic"><img src="/assets/apps/kannada-calendar/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>Kannada Calendar 2027</h2><p>Panchanga, muhurtas and rain stars.</p><span class="cap-row"><a class="get" href="https://play.google.com/store/apps/details?id=com.veebee.kancal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhero_kannada_calendar" rel="noopener" aria-label="Get Kannada Calendar 2027 on Google Play">Get it on Google Play</a><a class="more" href="#kannada-calendar">See the app</a></span></li><li style="--accent:#B870FF;--light:#E3C8FF;--deep:#2C0D52"><span class="ic"><img src="/assets/apps/hindi-calendar/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>Hindi Calendar 2027</h2><p>Aaj ka panchang, for your own city.</p><span class="cap-row"><span class="tag is-soon">Coming soon</span><a class="more" href="#hindi-calendar">See the app</a></span></li><li style="--accent:#4C9BFF;--light:#BFDcFF;--deep:#0A2A72"><span class="ic two"><img src="/assets/apps/veebee-player/icon-light.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><img src="/assets/apps/veebee-player/icon.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></span><h2>VeeBee Player</h2><p>Your videos, your music, your playlists.</p><span class="cap-row"><span class="tag is-soon">Coming soon</span><a class="more" href="#veebee-player">See the app</a></span></li></ul>
+</div></section>
+<main id="main"><span class="anchor" id="apps"></span><section class="app live lay-left" id="finance-calculator" style="--accent:#19C592;--light:#8FF0CF;--deep:#06264A"><div class="wrap act">
+<div class="act-head"><span class="ic"><img src="/assets/apps/finance-calculator/icon.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span><h2>Finance Calculator</h2><p class="line">Every money calculator. One app.</p></div>
+<div class="cast" aria-hidden="true"><div class="bit" style="left:58%;top:48%;--m:5;width:46%"><div class="phone " style="--ar:586/1204;--pw:46cqw;transform:rotateY(-12deg) rotateZ(2deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/finance-calculator/emi-sm.webp" srcset="/assets/apps/finance-calculator/emi-sm.webp 360w, /assets/apps/finance-calculator/emi-md.webp 480w, /assets/apps/finance-calculator/emi.webp 566w" sizes="(max-width:999px) 46vw, 322px" width="566" height="1204" alt="EMI Calculator showing a monthly EMI of ₹34,713" loading="lazy" decoding="async"></div></div><div class="lifts " style="aspect-ratio:566/1204"><img class="lift z1" src="/assets/apps/finance-calculator/card-emi-card.webp" alt="" width="711" height="548" loading="lazy" decoding="async" style="left:51.51%;top:28.42%;width:125.57%;--r:-3deg;--in:-0.5%"><img class="lift z2" src="/assets/apps/finance-calculator/card-emi-donut.webp" alt="" width="469" height="281" loading="lazy" decoding="async" style="left:84.42%;top:65.29%;width:82.87%;--r:4deg;--in:-10.3%"></div></div></div><img class="bit" src="/assets/apps/finance-calculator/cut-gold.webp" alt="" width="358" height="414" loading="lazy" decoding="async" style="left:16%;top:24%;--m:12;width:30.24%;--r:0deg"><img class="bit" src="/assets/apps/finance-calculator/cut-tax.webp" alt="" width="358" height="413" loading="lazy" decoding="async" style="left:14%;top:60%;--m:18;width:30.24%;--r:0deg"><img class="bit" src="/assets/apps/finance-calculator/card-goal-car.webp" alt="" width="699" height="347" loading="lazy" decoding="async" style="left:36%;top:88%;--m:21;width:54%;--r:3deg"></div>
+<div class="act-body"><p>Your home loan EMI, your SIP, both tax regimes, the value of old gold. Type a few numbers and see the answer, the chart and the year-by-year schedule.</p>
+<p class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_finance_calculator" rel="noopener" aria-label="Get Finance Calculator on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><button class="btn film" type="button" data-film="MiXP-P4ieK4" data-title="Finance Calculator film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></svg>Watch the film<span class="dur">32 sec</span></button><a class="btn" href="/finance-calculator.html">More about Finance Calculator</a></p></div>
+</div></section>
+<section class="cals" id="calendars">
+<div class="wrap"><h2 class="big">2027, in your language</h2><p class="lede">One calendar for each language, each with its own panchangam, festivals and good times. Pick yours.</p></div>
+<div class="year" style="--n:4"><a class="yr" href="#tamilan-calendar" style="--accent:#FF4B4B;--light:#FFB9A8;--deep:#4A0710;--i:0"><span class="digit" aria-hidden="true">2</span><span class="yr-phone" aria-hidden="true"><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/tamilan-calendar/daily-sm.webp" srcset="/assets/apps/tamilan-calendar/daily-sm.webp 360w, /assets/apps/tamilan-calendar/daily-md.webp 480w, /assets/apps/tamilan-calendar/daily.webp 640w" sizes="(max-width:760px) 62vw, 320px" width="640" height="1422" alt="Tamilan Calendar daily panchangam for 15 January 2027" loading="lazy" decoding="async"></div></div></div></span><span class="yr-name"><b lang="ta">தமிழன் நாள்காட்டி</b><span>Tamil</span></span></a><a class="yr" href="#telugu-calendar" style="--accent:#2FCB6B;--light:#B0F2C4;--deep:#053A1D;--i:1"><span class="digit" aria-hidden="true">0</span><span class="yr-phone" aria-hidden="true"><div class="phone " style="--ar:640/1246;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/telugu-calendar/home-sm.webp" srcset="/assets/apps/telugu-calendar/home-sm.webp 360w, /assets/apps/telugu-calendar/home-md.webp 480w, /assets/apps/telugu-calendar/home.webp 640w" sizes="(max-width:760px) 62vw, 320px" width="640" height="1246" alt="Telugu Calendar home screen, half in light mode and half in dark mode, with the home-screen widget" loading="lazy" decoding="async"></div></div><div class="lifts " style="aspect-ratio:640/1246"><img class="lift z1" src="/assets/apps/telugu-calendar/cut-fest2.webp" alt="" width="562" height="178" loading="lazy" decoding="async" style="left:82%;top:21.5%;width:89.6%;--r:0deg;--in:-9.6%"><img class="lift z2" src="/assets/apps/telugu-calendar/cut-dial.webp" alt="" width="693" height="693" loading="lazy" decoding="async" style="left:74%;top:79%;width:91.84%;--r:0deg;--in:-7.2%"></div></div></span><span class="yr-name"><b lang="te">తెలుగు క్యాలెండర్</b><span>Telugu</span></span></a><a class="yr" href="#kannada-calendar" style="--accent:#FFC928;--light:#FFE9A3;--deep:#463000;--i:2"><span class="digit" aria-hidden="true">2</span><span class="yr-phone" aria-hidden="true"><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/kannada-calendar/muhurta-sm.webp" srcset="/assets/apps/kannada-calendar/muhurta-sm.webp 360w, /assets/apps/kannada-calendar/muhurta-md.webp 480w, /assets/apps/kannada-calendar/muhurta.webp 640w" sizes="(max-width:760px) 62vw, 320px" width="640" height="1422" alt="Kannada Calendar muhurta days for weddings, May 2027" loading="lazy" decoding="async"></div></div></div></span><span class="yr-name"><b lang="kn">ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್</b><span>Kannada</span></span></a><a class="yr" href="#hindi-calendar" style="--accent:#B870FF;--light:#E3C8FF;--deep:#2C0D52;--i:3"><span class="digit" aria-hidden="true">7</span><span class="yr-phone" aria-hidden="true"><div class="phone " style="--ar:640/1310;"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/hindi-calendar/sankranti-sm.webp" srcset="/assets/apps/hindi-calendar/sankranti-sm.webp 360w, /assets/apps/hindi-calendar/sankranti-md.webp 480w, /assets/apps/hindi-calendar/sankranti.webp 640w" sizes="(max-width:760px) 62vw, 320px" width="640" height="1422" alt="Hindi Calendar page for Makar Sankranti" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/hindi-calendar/sankranti-sm.webp);--bs:46cqw 222.2cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></span><span class="yr-name"><b lang="hi">हिंदी कैलेंडर</b><span>Hindi, coming soon</span></span></a></div>
+<div class="sheets"><article class="sheet live lay-left" id="tamilan-calendar" style="--accent:#FF4B4B;--light:#FFB9A8;--deep:#4A0710"><div class="wrap act">
+<div class="act-head"><span class="ic"><img src="/assets/apps/tamilan-calendar/icon.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span><h3><b lang="ta">தமிழன் நாள்காட்டி</b><span>Tamilan Calendar 2027</span></h3><p class="line">Nalla Neram, every morning.</p></div>
+<div class="cast" aria-hidden="true"><img class="bit" src="/assets/apps/tamilan-calendar/cut-month.webp" alt="" width="1008" height="1315" loading="lazy" decoding="async" style="left:41%;top:45%;--m:5;width:80.64%;--r:0deg"><div class="bit" style="left:79%;top:57%;--m:11;width:37%"><div class="phone " style="--ar:640/1310;--pw:37cqw;transform:rotateY(-14deg) rotateZ(4deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/tamilan-calendar/home-sm.webp" srcset="/assets/apps/tamilan-calendar/home-sm.webp 360w, /assets/apps/tamilan-calendar/home-md.webp 480w, /assets/apps/tamilan-calendar/home.webp 640w" sizes="(max-width:999px) 37vw, 259px" width="640" height="1422" alt="Tamilan Calendar home screen for Thai Pongal, 15 January 2027" loading="lazy" decoding="async"></div></div></div></div><img class="bit" src="/assets/apps/tamilan-calendar/cut-audio3.webp" alt="" width="571" height="175" loading="lazy" decoding="async" style="left:26%;top:78%;--m:16;width:51.52%;--r:0deg"><img class="bit" src="/assets/apps/tamilan-calendar/cut-rama.webp" alt="" width="784" height="286" loading="lazy" decoding="async" style="left:38%;top:92%;--m:20;width:76.16%;--r:0deg"></div>
+<div class="act-body"><p>Nalla Neram and Gowri Nalla Neram for your district, Rasi Palan for all 12 rasis, 10 poruthams for a match, and the Kamba Ramayanam as audio stories.</p>
+<p class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.veebee.tamcal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_tamilan_calendar" rel="noopener" aria-label="Get Tamilan Calendar 2027 on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><button class="btn film" type="button" data-film="i_qVkXq3xvY" data-title="Tamilan Calendar 2027 film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></svg>Watch the film<span class="dur">45 sec</span></button><a class="btn" href="/tamilan-calendar.html">More about Tamilan Calendar 2027</a></p></div>
+</div></article>
+<article class="sheet live lay-right" id="telugu-calendar" style="--accent:#2FCB6B;--light:#B0F2C4;--deep:#053A1D"><div class="wrap act">
+<div class="act-head"><span class="ic"><img src="/assets/apps/telugu-calendar/icon.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span><h3><b lang="te">తెలుగు క్యాలెండర్</b><span>Telugu Calendar 2027</span></h3><p class="line">The panchangam, and a padyam a day.</p></div>
+<div class="cast" aria-hidden="true"><img class="bit" src="/assets/apps/telugu-calendar/cut-stars.webp" alt="" width="852" height="404" loading="lazy" decoding="async" style="left:50%;top:17%;--m:4;width:91.84%;--r:0deg"><img class="bit" src="/assets/apps/telugu-calendar/cut-dial.webp" alt="" width="693" height="693" loading="lazy" decoding="async" style="left:50%;top:55%;--m:9;width:64.96%;--r:0deg"><img class="bit" src="/assets/apps/telugu-calendar/cut-fest3.webp" alt="" width="562" height="178" loading="lazy" decoding="async" style="left:19%;top:66%;--m:17;width:42.56%;--r:0deg"><img class="bit" src="/assets/apps/telugu-calendar/cut-fest4.webp" alt="" width="562" height="178" loading="lazy" decoding="async" style="left:82%;top:42%;--m:14;width:38.08%;--r:0deg"><img class="bit" src="/assets/apps/telugu-calendar/cut-result.webp" alt="" width="538" height="117" loading="lazy" decoding="async" style="left:50%;top:81%;--m:13;width:67.2%;--r:0deg"><img class="bit" src="/assets/apps/telugu-calendar/cut-dasara.webp" alt="" width="784" height="286" loading="lazy" decoding="async" style="left:54%;top:94%;--m:20;width:80.64%;--r:0deg"></div>
+<div class="act-body"><p>Match two stars on all 36 gunas. Check Rahu Kalam, Durmuhurtam and Varjam before you step out. Then read the day&#x27;s padyam, from Sumati to Vemana.</p>
+<p class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.veebee.telcal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_telugu_calendar" rel="noopener" aria-label="Get Telugu Calendar 2027 on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><button class="btn film" type="button" data-film="-IP56mCDqiM" data-title="Telugu Calendar 2027 film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></svg>Watch the film<span class="dur">43 sec</span></button><a class="btn" href="/telugu-calendar.html">More about Telugu Calendar 2027</a></p></div>
+</div></article>
+<article class="sheet live lay-split" id="kannada-calendar" style="--accent:#FFC928;--light:#FFE9A3;--deep:#463000"><div class="wrap act">
+<div class="act-head"><span class="ic"><img src="/assets/apps/kannada-calendar/icon.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span><h3><b lang="kn">ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್</b><span>Kannada Calendar 2027</span></h3><p class="line">Panchanga, muhurtas and rain stars.</p></div>
+<div class="cast" aria-hidden="true"><div class="bit" style="left:50%;top:49%;--m:5;width:43%"><div class="phone " style="--ar:640/1310;--pw:43cqw;transform:rotateY(0deg) rotateZ(0deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/kannada-calendar/muhurta-sm.webp" srcset="/assets/apps/kannada-calendar/muhurta-sm.webp 360w, /assets/apps/kannada-calendar/muhurta-md.webp 480w, /assets/apps/kannada-calendar/muhurta.webp 640w" sizes="(max-width:999px) 43vw, 301px" width="640" height="1422" alt="Kannada Calendar muhurta days for weddings, May 2027" loading="lazy" decoding="async"></div></div></div></div><img class="bit" src="/assets/apps/kannada-calendar/cut-fest1.webp" alt="" width="559" height="184" loading="lazy" decoding="async" style="left:21%;top:24%;--m:14;width:45.92%;--r:0deg"><img class="bit" src="/assets/apps/kannada-calendar/cut-fest2.webp" alt="" width="560" height="184" loading="lazy" decoding="async" style="left:79%;top:38%;--m:10;width:45.92%;--r:0deg"><img class="bit" src="/assets/apps/kannada-calendar/cut-fest3.webp" alt="" width="559" height="184" loading="lazy" decoding="async" style="left:21%;top:57%;--m:17;width:47.04%;--r:0deg"><img class="bit" src="/assets/apps/kannada-calendar/cut-fest4.webp" alt="" width="560" height="184" loading="lazy" decoding="async" style="left:79%;top:70%;--m:13;width:45.92%;--r:0deg"><img class="bit" src="/assets/apps/kannada-calendar/cut-dasara.webp" alt="" width="784" height="283" loading="lazy" decoding="async" style="left:50%;top:92%;--m:21;width:89.6%;--r:0deg"></div>
+<div class="act-body"><p>Find a muhurta for a wedding or a griha pravesha. See when each Male Nakshatra begins. Start the morning with one of Sarvajna&#x27;s vachanas.</p>
+<p class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.veebee.kancal&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_kannada_calendar" rel="noopener" aria-label="Get Kannada Calendar 2027 on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><button class="btn film" type="button" data-film="QHkt_0d4TFI" data-title="Kannada Calendar 2027 film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></svg>Watch the film<span class="dur">50 sec</span></button><a class="btn" href="/kannada-calendar.html">More about Kannada Calendar 2027</a></p></div>
+</div></article>
+<article class="sheet soon lay-left" id="hindi-calendar" style="--accent:#B870FF;--light:#E3C8FF;--deep:#2C0D52"><div class="wrap act">
+<div class="act-head"><span class="ic"><img src="/assets/apps/hindi-calendar/icon.webp" alt="" width="76" height="76" loading="lazy" decoding="async"></span><h3><b lang="hi">हिंदी कैलेंडर</b><span>Hindi Calendar 2027</span></h3><p class="line">Aaj ka panchang, for your own city.</p></div>
+<div class="cast" aria-hidden="true"><div class="bit" style="left:21%;top:52%;--m:6;width:35%"><div class="phone " style="--ar:640/1310;--pw:35cqw;transform:rotateY(16deg) rotateZ(-8deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/hindi-calendar/diwali-sm.webp" srcset="/assets/apps/hindi-calendar/diwali-sm.webp 360w, /assets/apps/hindi-calendar/diwali-md.webp 480w, /assets/apps/hindi-calendar/diwali.webp 640w" sizes="(max-width:999px) 35vw, 245px" width="640" height="1422" alt="Hindi Calendar page for Diwali 2027" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/hindi-calendar/diwali-sm.webp);--bs:46cqw 222.2cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div><div class="bit" style="left:79%;top:52%;--m:6;width:35%"><div class="phone " style="--ar:640/1310;--pw:35cqw;transform:rotateY(-16deg) rotateZ(8deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/hindi-calendar/holidays-sm.webp" srcset="/assets/apps/hindi-calendar/holidays-sm.webp 360w, /assets/apps/hindi-calendar/holidays-md.webp 480w, /assets/apps/hindi-calendar/holidays.webp 640w" sizes="(max-width:999px) 35vw, 245px" width="640" height="1422" alt="Hindi Calendar government holidays for 2027" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/hindi-calendar/holidays-sm.webp);--bs:46cqw 222.2cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div><div class="bit" style="left:50%;top:50%;--m:14;width:42%"><div class="phone " style="--ar:640/1310;--pw:42cqw;transform:rotateY(0deg) rotateZ(0deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/hindi-calendar/choghadiya-sm.webp" srcset="/assets/apps/hindi-calendar/choghadiya-sm.webp 360w, /assets/apps/hindi-calendar/choghadiya-md.webp 480w, /assets/apps/hindi-calendar/choghadiya.webp 640w" sizes="(max-width:999px) 42vw, 294px" width="640" height="1422" alt="Hindi Calendar choghadiya for 15 January 2027" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/hindi-calendar/choghadiya-sm.webp);--bs:46cqw 222.2cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div></div>
+<div class="act-body"><p>Choghadiya for day and night, a muhurat finder for 10 occasions, 36 vrats with puja method and katha, and government holidays for every state.</p><p class="soon-note">Behind the glass for now. It opens here the day it reaches Google Play.</p>
+<p class="cta"><a class="btn" href="/hindi-calendar.html">More about Hindi Calendar 2027</a><span class="tag is-soon">Coming soon</span></p></div>
+</div></article>
+</div>
+</section>
+<span class="anchor" id="soon"></span><section class="app soon lay-right" id="veebee-player" style="--accent:#4C9BFF;--light:#BFDcFF;--deep:#0A2A72"><div class="wrap act">
+<div class="act-head"><div class="logos"><span class="ic big two"><img src="/assets/apps/veebee-player/icon-light.webp" alt="" width="132" height="132" loading="lazy" decoding="async"><img src="/assets/apps/veebee-player/icon.webp" alt="" width="132" height="132" loading="lazy" decoding="async"></span></div><h2>VeeBee Player</h2><p class="line">Your videos, your music, your playlists.</p></div>
+<div class="cast" aria-hidden="true"><div class="bit" style="left:72%;top:53%;--m:6;width:38%"><div class="phone " style="--ar:580/1250;--pw:38cqw;transform:rotateY(-14deg) rotateZ(6deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/veebee-player/videos-night-sm.webp" srcset="/assets/apps/veebee-player/videos-night-sm.webp 360w, /assets/apps/veebee-player/videos-night-md.webp 480w, /assets/apps/veebee-player/videos-night.webp 580w" sizes="(max-width:999px) 38vw, 266px" width="580" height="1252" alt="VeeBee Player video folders in dark mode" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/veebee-player/videos-night-sm.webp);--bs:46cqw 215.9cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div><div class="bit" style="left:36%;top:50%;--m:14;width:45%"><div class="phone " style="--ar:580/1250;--pw:45cqw;transform:rotateY(12deg) rotateZ(-3deg)"><span class="p-back"></span><span class="p-edge"></span><div class="p-face"><div class="p-screen"><img class="shot" src="/assets/apps/veebee-player/now-playing-sm.webp" srcset="/assets/apps/veebee-player/now-playing-sm.webp 360w, /assets/apps/veebee-player/now-playing-md.webp 480w, /assets/apps/veebee-player/now-playing.webp 580w" sizes="(max-width:999px) 45vw, 315px" width="580" height="1257" alt="VeeBee Player playing a song called Golden Hour" loading="lazy" decoding="async"><div class="reed" aria-hidden="true" style="--img:url(/assets/apps/veebee-player/now-playing-sm.webp);--bs:46cqw 216.7cqw"><div class="ribs"><i style="--x:2.45cqw"></i><i style="--x:-1.73cqw"></i><i style="--x:-5.91cqw"></i><i style="--x:-10.09cqw"></i><i style="--x:-14.27cqw"></i><i style="--x:-18.45cqw"></i><i style="--x:-22.64cqw"></i><i style="--x:-26.82cqw"></i><i style="--x:-31.00cqw"></i><i style="--x:-35.18cqw"></i><i style="--x:-39.36cqw"></i></div></div></div></div></div></div></div>
+<div class="act-body"><p>One player for the videos and songs already on your phone, with subtitles, touch gestures, lyrics and an equalizer. Add your own TV playlist and browse it with a guide. It comes with no channels and no content of its own.</p><p class="soon-note">Behind the glass for now. It opens here the day it reaches Google Play.</p>
+<p class="cta"><a class="btn" href="/veebee-player.html">More about VeeBee Player</a><span class="tag is-soon">Coming soon</span></p></div>
+</div></section>
+<section class="tools" id="tools"><div class="wrap">
+<h2 class="big">Work it out right here</h2><p class="lede">Slide for a quick answer, or open a full calculator. Free, right here on the site.</p>
+<div class="bench">
+<div class="pane calc" data-calc>
+<div class="tabs" role="group" aria-label="Calculator"><button type="button" aria-pressed="true" data-mode="emi">Loan EMI</button><button type="button" aria-pressed="false" data-mode="sip">SIP</button></div>
+<div class="calc-in"><div class="fields"></div>
+<div class="answer"><p class="head"><span data-head-label>Monthly EMI</span><strong data-head aria-live="polite">₹21,696</strong></p>
+<div class="split" aria-hidden="true"><i data-bar></i></div>
+<dl><div><dt data-a-label>Principal</dt><dd data-a>₹25.00 L</dd></div><div><dt data-b-label>Total interest</dt><dd data-b>₹27.07 L</dd></div><div><dt data-t-label>Total payable</dt><dd data-t>₹52.07 L</dd></div></dl></div></div>
+<p class="fine">An estimate for planning only, not financial advice. <a data-full href="/emi-calculator.html">Open the full EMI calculator</a></p>
+</div>
+<div class="rows"><a href="/emi-calculator.html"><span><b>EMI calculator</b><small>Home, car and personal loans</small></span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a><a href="/sip-calculator.html"><span><b>SIP calculator</b><small>What a monthly investment could grow to</small></span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a><a href="/income-tax-calculator-fy-2026-27.html"><span><b>Income tax, FY 2026-27</b><small>New regime or Old, side by side</small></span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></div>
+</div></div></section>
+<section class="qa" id="faq"><div class="wrap narrow"><h2 class="big">Good to know</h2><div class="faq"><details><summary><span>Are VeeBee apps free?</span></summary><p>Yes. Our apps are free and supported by ads. Finance Calculator also has a one-time Pro purchase that removes ads and lifts its saving limits.</p></details><details><summary><span>Which calendar languages can I get?</span></summary><p>Tamil, Telugu and Kannada are on Google Play today. Hindi is coming soon. Each one follows its own calendar, festivals and good times.</p></details><details><summary><span>Do I need to create an account?</span></summary><p>No. Finance Calculator and our calendars have no sign-up and no login.</p></details><details><summary><span>Does VeeBee offer loans, investments or financial advice?</span></summary><p>No. Finance Calculator and the calculators on this site are for planning only. Please speak to a qualified advisor before you make a financial decision.</p></details><details><summary><span>How do I report a problem or suggest a feature?</span></summary><p>Write to <a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a>. We read every message.</p></details></div></div></section><section class="studio" id="studio"><div class="wrap">
+<div class="shelf"><a href="#finance-calculator" aria-label="Finance Calculator"><span class="ic"><img src="/assets/apps/finance-calculator/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a><a href="#tamilan-calendar" aria-label="Tamilan Calendar 2027"><span class="ic"><img src="/assets/apps/tamilan-calendar/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a><a href="#telugu-calendar" aria-label="Telugu Calendar 2027"><span class="ic"><img src="/assets/apps/telugu-calendar/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a><a href="#kannada-calendar" aria-label="Kannada Calendar 2027"><span class="ic"><img src="/assets/apps/kannada-calendar/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a><a href="#hindi-calendar" aria-label="Hindi Calendar 2027"><span class="ic"><img src="/assets/apps/hindi-calendar/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a><a href="#veebee-player" aria-label="VeeBee Player"><span class="ic two"><img src="/assets/apps/veebee-player/icon-light.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><img src="/assets/apps/veebee-player/icon.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></span></a></div>
+<h2 class="big">One small studio in Bengaluru</h2>
+<p class="lede">Every app is native Android, built in Kotlin and Jetpack Compose. Free to use, supported by ads. The calendars and Finance Calculator need no account.</p>
+<p class="cta"><a class="btn solid" href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dhome_end" rel="noopener">See us on Google Play</a><a class="btn" href="https://www.youtube.com/@veebeecodeapps" rel="noopener">Watch the films</a></p>
+</div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="cols">
+<div><h2>Apps</h2><ul><li><a href="/finance-calculator.html">Finance Calculator</a></li><li><a href="/tamilan-calendar.html">Tamilan Calendar 2027</a></li><li><a href="/telugu-calendar.html">Telugu Calendar 2027</a></li><li><a href="/kannada-calendar.html">Kannada Calendar 2027</a></li><li><a href="/hindi-calendar.html">Hindi Calendar 2027</a> <small>soon</small></li><li><a href="/veebee-player.html">VeeBee Player</a> <small>soon</small></li></ul></div>
+<div><h2>Calculators</h2><ul><li><a href="/emi-calculator.html">EMI calculator</a></li><li><a href="/sip-calculator.html">SIP calculator</a></li><li><a href="/income-tax-calculator-fy-2026-27.html">Income tax, FY 2026-27</a></li></ul></div>
+<div><h2>Follow</h2><ul><li><a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps" rel="noopener">Google Play</a></li><li><a href="https://www.youtube.com/@veebeecodeapps" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/veebeecodes/" rel="noopener">LinkedIn</a></li></ul></div>
+<div><h2>Contact and legal</h2><ul><li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div>
+</div>
+<div class="sign" aria-hidden="true"><img src="/assets/img/vb-sign.webp" alt="" width="900" height="323" loading="lazy" decoding="async"></div>
+<p class="base">© <span data-year>2026</span> VeeBee Code Apps, Bengaluru, India. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</div></footer>
+<script src="/vb.js" defer></script>
 </body>
 </html>

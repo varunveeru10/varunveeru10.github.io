@@ -1,568 +1,72 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#040817">
-  <title>SIP Calculator | Mutual Fund SIP Return &amp; Wealth Growth Planner | VeeBee</title>
-  <meta name="description" content="Calculate mutual fund SIP returns, total wealth corpus, invested amount, and estimated capital gains with monthly compounding. Free online calculator by VeeBee Code Apps.">
-  <link rel="canonical" href="https://veebeecodes.me/sip-calculator.html">
-  <meta property="og:site_name" content="VeeBee Code Apps">
-  <meta property="og:title" content="SIP Calculator | Mutual Fund SIP Return &amp; Wealth Growth Planner | VeeBee">
-  <meta property="og:description" content="Calculate mutual fund SIP returns, total wealth corpus, invested amount, and estimated capital gains with monthly compounding. Free online calculator by VeeBee Code Apps.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://veebeecodes.me/sip-calculator.html">
-  <meta property="og:image" content="https://veebeecodes.me/assets/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SIP Calculator | Mutual Fund SIP Return &amp; Wealth Growth Planner | VeeBee">
-  <meta name="twitter:description" content="Calculate mutual fund SIP returns, total wealth corpus, invested amount, and estimated capital gains with monthly compounding. Free online calculator by VeeBee Code Apps.">
-  <meta name="twitter:image" content="https://veebeecodes.me/assets/og-image.png">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="calc.css">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "VeeBee Online SIP Calculator",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Web Browser",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "INR"
-    },
-    "description": "Interactive online mutual fund SIP return calculator with monthly compounding, invested capital breakdown, and wealth multiplier analysis."
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How does a Systematic Investment Plan (SIP) work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A Systematic Investment Plan (SIP) allows you to invest a fixed sum into mutual funds on a recurring monthly or quarterly date. This enables rupee cost averaging (buying more units when markets are down and fewer when markets are up) and harnesses compound growth over time."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What expected annual return rate should I use for equity mutual funds in India?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Historically, Indian broad-market equity indices (Nifty 50 and Sensex) have delivered 11% to 14% annualized returns over 10 to 15-year holding horizons. Conservative planning typically uses 10% to 12% for large-cap and diversified equity funds."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is a Step-Up SIP?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A Step-Up or Top-Up SIP automatically increases your monthly investment contribution by a fixed percentage (for example, 10% each year) in tandem with annual salary increments. This dramatically increases your terminal wealth compared to a flat SIP."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are returns from SIP investments guaranteed?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Mutual fund investments are subject to market risks, and returns fluctuate based on portfolio performance and market conditions. Calculations shown are mathematical projections based on assumed average compound annual growth rates (CAGR)."
-        }
-      }
-    ]
-  }
-]
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIP Calculator: What Your Monthly SIP Could Grow To | VeeBee</title>
+<meta name="description" content="See what a monthly mutual fund SIP could grow to, how much of it is your own money and how much is growth, year by year. Free, no sign-up.">
+<link rel="canonical" href="https://veebeecodes.me/sip-calculator.html">
+<meta name="theme-color" content="#040817">
+<meta property="og:site_name" content="VeeBee Code Apps">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SIP Calculator: What Your Monthly SIP Could Grow To | VeeBee">
+<meta property="og:description" content="See what a monthly mutual fund SIP could grow to, how much of it is your own money and how much is growth, year by year. Free, no sign-up.">
+<meta property="og:url" content="https://veebeecodes.me/sip-calculator.html">
+<meta property="og:image" content="https://veebeecodes.me/assets/share/sip.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SIP calculator">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&innerHeight>=520){d.classList.add("fx");if(!(window.CSS&&CSS.supports("animation-timeline","view()")))d.classList.add("fx-js")}})(document.documentElement)</script>
+<link rel="stylesheet" href="/vb.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SIP calculator","url":"https://veebeecodes.me/sip-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"See what a monthly mutual fund SIP could grow to, how much of it is your own money and how much is growth, year by year. Free, no sign-up.","publisher":{"@type":"Organization","name":"VeeBee Code Apps","url":"https://veebeecodes.me/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does a SIP work?","acceptedAnswer":{"@type":"Answer","text":"You invest a fixed amount in a mutual fund on a set date every month. You buy more units when the market is down and fewer when it is up, and the returns stay invested and grow too."}},{"@type":"Question","name":"What return should I assume?","acceptedAnswer":{"@type":"Answer","text":"Over holding periods of 10 to 15 years, the Nifty 50 and Sensex have returned about 11% to 14% a year. For large-cap and diversified equity funds, 10% to 12% is the more careful figure to plan with."}},{"@type":"Question","name":"Are SIP returns guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. Mutual fund investments are subject to market risks. This is a projection that assumes the same return every year, and real returns go up and down."}},{"@type":"Question","name":"Can I pause or stop a SIP?","acceptedAnswer":{"@type":"Answer","text":"Yes. In open-ended funds you can pause or stop at any time, or redeem your units, subject to any exit load or the ELSS lock-in."}},{"@type":"Question","name":"How are the gains taxed?","acceptedAnswer":{"@type":"Answer","text":"For equity funds, gains on units held for more than 12 months are taxed at 12.5% on the part above ₹1.25 lakh a year. Gains on units held for 12 months or less are taxed at 20%."}},{"@type":"Question","name":"Is a SIP better than a lump sum?","acceptedAnswer":{"@type":"Answer","text":"A SIP takes the timing out of it and builds a habit. A lump sum can do better in a steadily rising market, but it is exposed to all of a fall."}},{"@type":"Question","name":"What is a step-up SIP?","acceptedAnswer":{"@type":"Answer","text":"A SIP that goes up by a set percentage every year, for example 10%, usually as your salary does. Finance Calculator has a step-up SIP calculator."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://veebeecodes.me/"},{"@type":"ListItem","position":2,"name":"SIP calculator","item":"https://veebeecodes.me/sip-calculator.html"}]}</script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="spot"></div><div class="grain"></div></div>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="nav">
-    <div class="wrap bar">
-      <a class="brand" href="/" aria-label="VeeBee Code Apps home"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
-      <nav class="links" id="site-links" aria-label="Main">
-        <a href="/#apps">Apps</a>
-        <a href="/#soon">Coming soon</a>
-        <a href="/#tools" aria-current="page">Tools</a>
-        <a href="/#studio">Studio</a>
-      </nav>
-      <a class="btn btn-primary btn-sm" data-magnetic href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dnav">Get the apps</a>
-      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="site-links"><span></span><span></span><span></span></button>
-    </div>
-  </header>
-  <main id="main">
-<div class="wrap calc-page">
-    <!-- Breadcrumb -->
-    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-      <ol class="breadcrumb-list">
-        <li><a href="/">Home</a></li>
-        <li class="breadcrumb-sep" aria-hidden="true">/</li>
-        <li><span>Calculators</span></li>
-        <li class="breadcrumb-sep" aria-hidden="true">/</li>
-        <li class="breadcrumb-current" aria-current="page">SIP Calculator</li>
-      </ol>
-    </nav>
-
-    <!-- Page Title & Header -->
-    <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
-      <span class="section-eyebrow">Investment &amp; Wealth Planner</span>
-      <h1 class="section-title" style="font-size: 2.25rem;">SIP Calculator — Mutual Fund Wealth Growth Planner</h1>
-      <p class="section-desc" style="margin-inline: 0; max-width: 760px;">
-        Discover how regular monthly investments compound over time. Calculate your expected maturity corpus, total capital invested, and net capital gain using exact monthly advance compounding. Your inputs never leave your browser.
-      </p>
-    </div>
-
-    <!-- Interactive Calculator Card -->
-    <div class="calc-demo-card">
-      <div class="calc-presets-bar">
-        <span class="calc-presets-label">Popular Investment Goals:</span>
-        <div class="calc-preset-group" role="group" aria-label="Investment Scenarios">
-          <button type="button" class="preset-chip" onclick="setSipPreset(5000, 12.0, 10, this)">Starter • ₹5K/mo (10Y)</button>
-          <button type="button" class="preset-chip is-active" onclick="setSipPreset(10000, 12.0, 10, this)">Balanced • ₹10K/mo (10Y)</button>
-          <button type="button" class="preset-chip" onclick="setSipPreset(25000, 14.0, 15, this)">Wealth Builder • ₹25K/mo (15Y)</button>
-        </div>
-      </div>
-
-      <div class="calc-demo-body">
-        <!-- Controls Column -->
-        <div class="calc-sliders">
-          <!-- Monthly Investment -->
-          <div class="slider-group">
-            <div class="slider-header">
-              <label for="input-monthly-val">Monthly Investment (₹)</label>
-              <input type="text" id="input-monthly-val" class="calc-val-input" inputmode="decimal" value="₹ 10,000" oninput="parseMonthlyInput(this.value)" onblur="blurMonthlyInput(this.value)" aria-label="Monthly Investment Amount in Rupees">
-            </div>
-            <input type="range" id="slider-monthly" class="veebee-slider" min="500" max="100000" step="500" value="10000" aria-label="Monthly Investment Slider" oninput="syncMonthlySlider(this.value)">
-            <div class="slider-scale">
-              <span>₹ 500</span>
-              <span>₹ 25K</span>
-              <span>₹ 50K</span>
-              <span>₹ 1 Lakh</span>
-            </div>
-          </div>
-
-          <!-- Expected Annual Return Rate -->
-          <div class="slider-group">
-            <div class="slider-header">
-              <label for="input-return-val">Expected Return Rate (% p.a.)</label>
-              <input type="text" id="input-return-val" class="calc-val-input" inputmode="decimal" value="12.0%" oninput="parseReturnInput(this.value)" onblur="blurReturnInput(this.value)" aria-label="Expected Return Rate Percentage per Annum">
-            </div>
-            <input type="range" id="slider-return" class="veebee-slider" min="1.0" max="30.0" step="0.1" value="12.0" aria-label="Expected Return Rate Slider" oninput="syncReturnSlider(this.value)">
-            <div class="slider-scale">
-              <span>1%</span>
-              <span>10%</span>
-              <span>15%</span>
-              <span>30%</span>
-            </div>
-          </div>
-
-          <!-- Time Horizon -->
-          <div class="slider-group" style="margin-bottom: 0;">
-            <div class="slider-header">
-              <label for="input-tenure-val">Investment Period (Years)</label>
-              <input type="text" id="input-tenure-val" class="calc-val-input" inputmode="decimal" value="10 Yrs" oninput="parseTenureInput(this.value)" onblur="blurTenureInput(this.value)" aria-label="Investment Period in Years">
-            </div>
-            <input type="range" id="slider-tenure" class="veebee-slider" min="1" max="40" step="1" value="10" aria-label="Investment Period Slider" oninput="syncTenureSlider(this.value)">
-            <div class="slider-scale">
-              <span>1 Yr</span>
-              <span>10 Yrs</span>
-              <span>25 Yrs</span>
-              <span>40 Yrs</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Results Column -->
-        <div class="calc-result-box" aria-live="polite">
-          <div class="calc-result-eyebrow">Estimated Maturity Corpus</div>
-          <div class="calc-result-emi" id="res-corpus">₹ 23,23,391</div>
-
-          <div class="calc-breakdown-grid">
-            <div class="cb-item">
-              <span>Total Invested</span>
-              <strong id="res-invested">₹ 12,00,000</strong>
-            </div>
-            <div class="cb-item">
-              <span>Estimated Capital Gains</span>
-              <strong id="res-gain">₹ 11,23,391</strong>
-            </div>
-            <div class="cb-item">
-              <span>Wealth Multiplier</span>
-              <strong id="res-multiplier">1.94x of principal</strong>
-            </div>
-            <div class="cb-item">
-              <span>Gain Share</span>
-              <strong id="res-share">48.3% of corpus</strong>
-            </div>
-          </div>
-
-          <!-- Visual Ratio Bar -->
-          <div class="progress-ratio-bar" aria-hidden="true">
-            <div class="ratio-principal" id="bar-invested" style="width: 51.7%;"></div>
-            <div class="ratio-interest" id="bar-gain" style="width: 48.3%;"></div>
-          </div>
-          <div class="ratio-legend">
-            <span id="legend-invested">● Invested (51.7%)</span>
-            <span id="legend-gain">● Capital Gain (48.3%)</span>
-          </div>
-
-          <div class="calc-disclaimer-note">
-            Calculated with monthly compounding where payments occur at the beginning of each month. Mutual fund investments are subject to market risks.
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Math Explanation & Worked Example Section -->
-    <section class="section-block" style="padding-top: 2.5rem;">
-      <div class="section-header" style="text-align: left; margin-bottom: 1.25rem;">
-        <span class="section-eyebrow">Mathematical Mechanics</span>
-        <h2 class="section-title" style="font-size: 1.85rem;">How SIP Compound Growth Is Calculated</h2>
-      </div>
-
-      <div class="worked-example-card">
-        <p style="font-size: 0.98rem; line-height: 1.7; color: var(--text-dark);">
-          A Systematic Investment Plan works on the principle of an <strong>annuity due</strong>, where each installment is invested at the beginning of every month and earns compound interest for the remainder of the total investment duration.
-        </p>
-        <p style="font-size: 0.98rem; line-height: 1.7; color: var(--text-dark);">
-          The future maturity value (\(M\)) is calculated mathematically using the compound interest formula:
-        </p>
-
-        <div class="formula-display">
-          M = P × [ (1 + i) × ((1 + i)^n - 1) / i ]
-        </div>
-
-        <ul style="margin: 1rem 0 1.5rem 1.25rem; font-size: 0.94rem; color: var(--text-muted); line-height: 1.8;">
-          <li><strong>P:</strong> Fixed monthly investment amount.</li>
-          <li><strong>i (Monthly Periodic Return):</strong> Annual expected return rate divided by 12 and divided by 100 (e.g. 12% p.a. = 12 / 1200 = 0.01 per month).</li>
-          <li><strong>n:</strong> Total number of monthly installments paid (\(\text{Years} \times 12\)).</li>
-        </ul>
-
-        <h3 style="font-size: 1.2rem; color: var(--brand-navy); margin-top: 1.5rem; margin-bottom: 0.75rem;">Step-by-Step Worked Example (Using Initial Values)</h3>
-        <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-dark);">
-          Let us calculate the wealth accumulated from a monthly SIP of <strong>₹10,000</strong> for <strong>10 years (120 months)</strong> at an expected return of <strong>12.0% p.a.</strong>:
-        </p>
-        <ol style="margin: 0.75rem 0 1rem 1.25rem; font-size: 0.94rem; color: var(--text-muted); line-height: 1.8;">
-          <li>Monthly return rate: <code>i = 12.0 / 12 / 100 = 0.01</code></li>
-          <li>Number of monthly installments: <code>n = 10 × 12 = 120</code></li>
-          <li>Total capital invested: <code>10,000 × 120 = ₹12,00,000</code></li>
-          <li>Compound multiplier: <code>(1 + 0.01)^120 = (1.01)^120 ≈ 3.300387</code></li>
-          <li>Growth factor: <code>((1.01)^120 - 1) / 0.01 = 2.300387 / 0.01 = 230.0387</code></li>
-          <li>Pre-compounding factor: <code>10,000 × 1.01 × 230.0387 = ₹23,23,390.79</code></li>
-          <li>Total Maturity Value (Corpus): <strong>₹23,23,391</strong> (rounded to nearest rupee)</li>
-          <li>Net Capital Gain: <code>₹23,23,391 - ₹12,00,000 = ₹11,23,391</code></li>
-          <li>Wealth Multiplier: <code>₹23,23,391 / ₹12,00,000 = 1.94x</code></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="section-block" style="padding-top: 1rem;">
-      <div class="section-header" style="text-align: left; margin-bottom: 1.25rem;">
-        <span class="section-eyebrow">Frequently Asked Questions</span>
-        <h2 class="section-title" style="font-size: 1.85rem;">SIP &amp; Mutual Fund FAQs</h2>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
-            <span>Can I pause, increase, or withdraw my SIP at any time?</span>
-            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            Yes. In open-ended mutual funds, SIPs offer complete liquidity. You can pause or stop your SIP mandate without penalty, or redeem your accumulated units (subject to any fund exit load or statutory ELSS lock-in period).
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
-            <span>How are capital gains taxed on equity mutual fund SIPs in India?</span>
-            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            For equity-oriented funds, gains on units held for more than 12 months are treated as Long Term Capital Gains (LTCG) and taxed at 12.5% on annual gains exceeding ₹1.25 Lakhs (post-July 2024 budget rules). Gains on units held for 12 months or less are Short Term Capital Gains (STCG) taxed at 20%.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
-            <span>Is SIP better than investing a lump sum?</span>
-            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            SIPs eliminate the emotional stress of timing volatile markets through rupee cost averaging and build disciplined savings. Lump sum investing can outperform during steady bull markets, but SIPs significantly protect you from market peak drawdowns.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
-            <span>Does this web calculator save my investment plans?</span>
-            <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            No. Your inputs never leave your browser. This web page calculates results entirely on your device with zero network transmission. To save multiple SIP plans, track your overall private net worth, and set target milestones offline, download our Android application.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Google Play App Promotion Banner -->
-    <div class="calc-app-cta-banner">
-      <div class="calc-app-cta-text">
-        <h3>Save results, export PDF reports and track goals in the app</h3>
-        <p>
-          Model step-up annual SIP increases, inflation-adjusted corpus requirements, and private retirement milestones on your Android device with <strong>VeeBee: Finance Calculator</strong>. Data stays on your device with no login required.
-        </p>
-      </div>
-      <div>
-        <a href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsip_calculator_page" class="btn btn-primary" target="_blank" rel="noopener">
-          <svg class="btn-gp-icon" viewBox="0 0 500 500" width="18" height="18" aria-hidden="true">
-            <path d="M403.4 228.6L125.8 68.4c-18.7-10.8-38.8-1.5-38.8 20.1v323c0 21.6 20.1 30.9 38.8 20.1l277.6-160.2c18.7-10.8 18.7-32 0-42.8z" fill="#FFFFFF"/>
-          </svg>
-          <span>Get Free on Google Play</span>
-        </a>
-      </div>
-    </div>
-    </div>
-    <script>
-    function toggleMenu() {
-      const menu = document.getElementById('nav-links');
-      const btn = document.getElementById('nav-toggle-btn');
-      if (menu) {
-        const isOpen = menu.classList.toggle('is-open');
-        if (btn) {
-          btn.classList.toggle('is-active', isOpen);
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        }
-      }
-    }
-
-    function closeMenu() {
-      const menu = document.getElementById('nav-links');
-      const btn = document.getElementById('nav-toggle-btn');
-      if (menu && menu.classList.contains('is-open')) {
-        menu.classList.remove('is-open');
-        if (btn) {
-          btn.classList.remove('is-active');
-          btn.setAttribute('aria-expanded', 'false');
-        }
-      }
-    }
-
-    function toggleFaq(btn) {
-      const item = btn.closest('.faq-item');
-      if (!item) return;
-      const isOpen = item.classList.contains('is-open');
-      document.querySelectorAll('.faq-item').forEach(i => {
-        i.classList.remove('is-open');
-        const b = i.querySelector('.faq-trigger');
-        if (b) b.setAttribute('aria-expanded', 'false');
-      });
-      if (!isOpen) {
-        item.classList.add('is-open');
-        btn.setAttribute('aria-expanded', 'true');
-      }
-    }
-
-    let monthlyInvestment = 10000;
-    let expectedReturnRate = 12.0;
-    let tenureYears = 10;
-
-    function formatInr(val) {
-      return new Intl.NumberFormat('en-IN', {
-        style: 'currency',
-        currency: 'INR',
-        maximumFractionDigits: 0
-      }).format(Math.round(val));
-    }
-
-    function parseInr(val) {
-      if (val === null || val === undefined) return 0;
-      if (typeof val === 'number') return isNaN(val) ? 0 : val;
-      const cleaned = String(val).replace(/[^0-9.]/g, '');
-      if (!cleaned) return 0;
-      const num = parseFloat(cleaned);
-      return isNaN(num) ? 0 : num;
-    }
-
-    function parseMonthlyInput(val) {
-      monthlyInvestment = Math.max(0, parseInr(val));
-      document.getElementById('slider-monthly').value = Math.min(Math.max(monthlyInvestment, 500), 100000);
-      calculateSip();
-    }
-
-    function blurMonthlyInput(val) {
-      const parsed = parseInr(val);
-      monthlyInvestment = Math.max(100, Math.min(10000000, parsed || 10000));
-      document.getElementById('input-monthly-val').value = formatInr(monthlyInvestment);
-      document.getElementById('slider-monthly').value = Math.min(Math.max(monthlyInvestment, 500), 100000);
-      calculateSip();
-    }
-
-    function syncMonthlySlider(val) {
-      monthlyInvestment = parseFloat(val) || 0;
-      document.getElementById('input-monthly-val').value = formatInr(monthlyInvestment);
-      calculateSip();
-    }
-
-    function parseReturnInput(val) {
-      const parsed = parseInr(val);
-      if (parsed > 0) {
-        expectedReturnRate = Math.max(0.1, Math.min(30.0, parsed));
-        document.getElementById('slider-return').value = expectedReturnRate;
-        calculateSip();
-      }
-    }
-
-    function blurReturnInput(val) {
-      const parsed = parseInr(val);
-      expectedReturnRate = Math.max(0.1, Math.min(30.0, parsed || 12.0));
-      document.getElementById('input-return-val').value = expectedReturnRate.toFixed(1) + '%';
-      document.getElementById('slider-return').value = expectedReturnRate;
-      calculateSip();
-    }
-
-    function syncReturnSlider(val) {
-      expectedReturnRate = parseFloat(val) || 0;
-      document.getElementById('input-return-val').value = expectedReturnRate.toFixed(1) + '%';
-      calculateSip();
-    }
-
-    function parseTenureInput(val) {
-      const parsed = Math.round(parseInr(val));
-      if (parsed > 0) {
-        tenureYears = Math.max(1, Math.min(40, parsed));
-        document.getElementById('slider-tenure').value = tenureYears;
-        calculateSip();
-      }
-    }
-
-    function blurTenureInput(val) {
-      const parsed = Math.round(parseInr(val));
-      tenureYears = Math.max(1, Math.min(40, parsed || 10));
-      document.getElementById('input-tenure-val').value = tenureYears + ' Yrs';
-      document.getElementById('slider-tenure').value = tenureYears;
-      calculateSip();
-    }
-
-    function syncTenureSlider(val) {
-      tenureYears = parseFloat(val) || 0;
-      document.getElementById('input-tenure-val').value = tenureYears + ' Yrs';
-      calculateSip();
-    }
-
-    function calculateSip() {
-      const p = monthlyInvestment;
-      const rateAnnual = expectedReturnRate;
-      const years = tenureYears;
-
-      const monthlyRate = rateAnnual / 12 / 100;
-      const totalMonths = Math.round(years * 12);
-
-      let corpus = 0;
-      for (let m = 1; m <= totalMonths; m++) {
-        corpus = (corpus + p) * (1 + monthlyRate);
-      }
-
-      const totalInvested = p * totalMonths;
-      const estimatedReturns = Math.max(0, corpus - totalInvested);
-      const multiplier = totalInvested > 0 ? (corpus / totalInvested) : 1.0;
-
-      const investedPct = corpus > 0 ? (totalInvested / corpus) * 100 : 100;
-      const returnsPct = corpus > 0 ? (estimatedReturns / corpus) * 100 : 0;
-
-      document.getElementById('res-corpus').textContent = formatInr(corpus);
-      document.getElementById('res-invested').textContent = formatInr(totalInvested);
-      document.getElementById('res-gain').textContent = formatInr(estimatedReturns);
-      document.getElementById('res-multiplier').textContent = multiplier.toFixed(2) + 'x of principal';
-      document.getElementById('res-share').textContent = returnsPct.toFixed(1) + '% of corpus';
-
-      document.getElementById('bar-invested').style.width = investedPct.toFixed(1) + '%';
-      document.getElementById('bar-gain').style.width = returnsPct.toFixed(1) + '%';
-      document.getElementById('legend-invested').textContent = '● Invested (' + investedPct.toFixed(1) + '%)';
-      document.getElementById('legend-gain').textContent = '● Capital Gain (' + returnsPct.toFixed(1) + '%)';
-    }
-
-    function setSipPreset(p, r, t, chip) {
-      document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('is-active'));
-      chip.classList.add('is-active');
-      monthlyInvestment = p;
-      expectedReturnRate = r;
-      tenureYears = t;
-      document.getElementById('slider-monthly').value = Math.min(p, 100000);
-      document.getElementById('input-monthly-val').value = formatInr(p);
-      document.getElementById('slider-return').value = r;
-      document.getElementById('input-return-val').value = r.toFixed(1) + '%';
-      document.getElementById('slider-tenure').value = t;
-      document.getElementById('input-tenure-val').value = t + ' Yrs';
-      calculateSip();
-    }
-
-    document.addEventListener('DOMContentLoaded', calculateSip);
-  </script>
-  </main>
-  <footer class="footer">
-    <div class="wrap">
-      <div class="cols">
-        <div class="about">
-          <a class="brand" href="/"><img src="assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span><b>VeeBee</b> Code Apps</span></a>
-          <p>An independent Android studio in Bengaluru, India. We make focused, well-crafted apps for everyday life.</p>
-          <div class="social">
-            <a href="mailto:contact@veebeecodes.me" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-            <a href="https://www.linkedin.com/company/veebeecodes/" aria-label="LinkedIn" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13v5.43h-4v-4.81c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.89h-4v-11Z"/></svg></a>
-            <a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps" aria-label="Google Play" rel="noopener"><img src="assets/img/play-white.webp" alt="" width="18" height="18" style="width:18px;height:auto"></a>
-          </div>
-        </div>
-        <div>
-          <h4>Apps</h4>
-          <ul>
-            <li><a href="/#finance-calculator">Finance Calculator</a></li>
-            <li><a href="/#tamilan-calendar">Tamilan Calendar</a></li>
-            <li><a href="/#soon">VeeBee Player <span style="color:var(--dim)">· soon</span></a></li>
-            <li><a href="/#soon">Calendar editions <span style="color:var(--dim)">· soon</span></a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Tools</h4>
-          <ul>
-            <li><a href="emi-calculator.html">EMI calculator</a></li>
-            <li><a href="sip-calculator.html">SIP calculator</a></li>
-            <li><a href="income-tax-calculator-fy-2026-27.html">Income tax FY 2026-27</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Studio</h4>
-          <ul>
-            <li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li>
-            <li><a href="privacy.html">Privacy policy</a></li>
-            <li><a href="terms.html">Terms of service</a></li>
-            <li><a href="disclaimer.html">Disclaimer</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="wordmark" aria-hidden="true">VeeBee</div>
-      <div class="base">
-        <span>© <span data-year>2026</span> VeeBee Code Apps · Bengaluru, India</span>
-        <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
-      </div>
-    </div>
-  </footer>
-  <script src="site.js" defer></script>
+<body class="calcpage">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="bar">
+<a class="brand" href="/" aria-label="VeeBee Code Apps, home"><img src="/assets/img/vb-mark-light.webp" alt="" width="240" height="86"><span>VeeBee Code Apps</span></a>
+<nav id="menu" aria-label="Main"><a href="/#apps">Apps</a><a href="/#calendars">Calendars</a><a href="/#tools">Calculators</a><a href="/#studio">Studio</a></nav>
+<a class="btn small" href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dnav" rel="noopener">Google Play</a>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</div></header>
+<main id="main"><section class="chead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">SIP calculator</span></nav>
+<h1>SIP calculator</h1><p class="intro">What a monthly investment could grow to. Slide, or type your own numbers.</p></div></section>
+<section class="mach" data-full-calc="sip"><div class="wrap">
+<div class="pane big-calc"><div class="chips" role="group" aria-label="Examples"><button type="button" data-preset="5000,12,10" aria-pressed="false"><b>Starter</b><small>₹5,000 for 10 years</small></button><button type="button" data-preset="10000,12,10" aria-pressed="true"><b>Balanced</b><small>₹10,000 for 10 years</small></button><button type="button" data-preset="25000,14,15" aria-pressed="false"><b>Wealth builder</b><small>₹25,000 for 15 years</small></button></div>
+<div class="calc2"><div class="fields2"><div class="fld"><div class="fld-top"><label for="input-monthly-val">Monthly investment</label><input class="type" id="input-monthly-val" type="text" inputmode="decimal" autocomplete="off" value="₹10,000"></div>
+<input class="range" id="slider-monthly" type="range" min="500" max="100000" step="500" value="10000" aria-label="Monthly investment, slider"><p class="ends" aria-hidden="true"><span>₹500</span><span>₹1 lakh</span></p></div><div class="fld"><div class="fld-top"><label for="input-return-val">Expected return, per year</label><input class="type" id="input-return-val" type="text" inputmode="decimal" autocomplete="off" value="12.0%"></div>
+<input class="range" id="slider-return" type="range" min="1.0" max="30.0" step="0.1" value="12" aria-label="Expected return, per year, slider"><p class="ends" aria-hidden="true"><span>1%</span><span>30%</span></p></div><div class="fld"><div class="fld-top"><label for="input-tenure-val">Time</label><input class="type" id="input-tenure-val" type="text" inputmode="decimal" autocomplete="off" value="10 years"></div>
+<input class="range" id="slider-tenure" type="range" min="1" max="40" step="1" value="10" aria-label="Time, slider"><p class="ends" aria-hidden="true"><span>1 year</span><span>40 years</span></p></div></div>
+<p class="total"><span>Could grow to</span><strong id="res-corpus">₹23,23,391</strong></p>
+<div class="rest"><div class="split" aria-hidden="true"><i id="bar"></i></div><dl><div><dt><i class="k1"></i>You put in</dt><dd id="res-invested">₹12,00,000</dd></div><div><dt><i class="k2"></i>Growth</dt><dd id="res-gain">₹11,23,391</dd></div><div><dt>Your money, multiplied</dt><dd id="res-multiplier">1.94 times</dd></div><div><dt>Growth share</dt><dd id="res-share">48.4% of the total</dd></div></dl></div></div></div>
+<div class="years sip"><div class="years-top"><h2>How it builds, year by year</h2><p id="turn">At this rate, what you put in is still the larger part after 10 years.</p></div>
+<div class="glasspane"><div id="ribs" aria-hidden="true"></div><input id="year-pick" type="range" min="1" max="10" value="5" aria-label="Pick a year"></div>
+<p class="axis" aria-hidden="true"><span>Year 1</span><span class="key"><i class="k1"></i>You put in <i class="k2"></i>Growth </span><span id="last-year">Year 10</span></p>
+<p id="year-say" class="say"></p>
+<details class="sched"><summary>Every year in a table</summary><div class="scroll" tabindex="0" role="region" aria-label="Every year in a table"><table><thead><tr><th scope="col">Year</th><th scope="col">You put in</th><th scope="col">Growth</th><th scope="col">Value</th></tr></thead><tbody id="schedule"></tbody></table></div></details></div>
+<p class="fine">Assumes you invest at the start of each month and earn the same return every month. Mutual fund investments are subject to market risks. An estimate for planning only, not financial advice.</p></div></section>
+<section class="how"><div class="wrap duo"><div><h2 class="big">How SIP growth is worked out</h2><p class="lede">Every instalment is invested at the start of its month and earns returns from then until the end, so the early ones grow the longest.</p><p class="formula">M = P × (1 + i) × ((1 + i)<sup>n</sup> − 1) ÷ i</p><dl class="terms"><div><dt>M</dt><dd>The value at the end</dd></div><div><dt>P</dt><dd>What you invest every month</dd></div><div><dt>i</dt><dd>The yearly return, divided by 12 and by 100</dd></div><div><dt>n</dt><dd>The number of months</dd></div></dl></div>
+<div class="sum"><h3>₹10,000 a month at 12% for 10 years</h3><ol><li><span>i = 12 ÷ 12 ÷ 100</span><b>0.01</b></li><li><span>Months: 10 × 12</span><b>120</b></li><li><span>You put in: 10,000 × 120</span><b>₹12,00,000</b></li><li><span>1.01<sup>120</sup></span><b>3.300387</b></li><li><span>(3.300387 − 1) ÷ 0.01</span><b>230.0387</b></li><li><span>10,000 × 1.01 × 230.0387</span><b>₹23,23,391</b></li><li><span>Growth</span><b>₹11,23,391</b></li></ol></div></div></section>
+<section class="qa" id="faq"><div class="wrap narrow"><h2 class="big">Good to know</h2><div class="faq"><details><summary><span>How does a SIP work?</span></summary><p>You invest a fixed amount in a mutual fund on a set date every month. You buy more units when the market is down and fewer when it is up, and the returns stay invested and grow too.</p></details><details><summary><span>What return should I assume?</span></summary><p>Over holding periods of 10 to 15 years, the Nifty 50 and Sensex have returned about 11% to 14% a year. For large-cap and diversified equity funds, 10% to 12% is the more careful figure to plan with.</p></details><details><summary><span>Are SIP returns guaranteed?</span></summary><p>No. Mutual fund investments are subject to market risks. This is a projection that assumes the same return every year, and real returns go up and down.</p></details><details><summary><span>Can I pause or stop a SIP?</span></summary><p>Yes. In open-ended funds you can pause or stop at any time, or redeem your units, subject to any exit load or the ELSS lock-in.</p></details><details><summary><span>How are the gains taxed?</span></summary><p>For equity funds, gains on units held for more than 12 months are taxed at 12.5% on the part above ₹1.25 lakh a year. Gains on units held for 12 months or less are taxed at 20%.</p></details><details><summary><span>Is a SIP better than a lump sum?</span></summary><p>A SIP takes the timing out of it and builds a habit. A lump sum can do better in a steadily rising market, but it is exposed to all of a fall.</p></details><details><summary><span>What is a step-up SIP?</span></summary><p>A SIP that goes up by a set percentage every year, for example 10%, usually as your salary does. Finance Calculator has a step-up SIP calculator.</p></details></div></div></section>
+<section class="more-calc"><div class="wrap duo" style="--accent:#19C592;--light:#8FF0CF;--deep:#06264A"><div><span class="ic"><img src="/assets/apps/finance-calculator/icon.webp" alt="" width="88" height="88" loading="lazy" decoding="async"></span><h2 class="big">74 calculators, one app</h2><p class="lede">EMI, SIP, income tax, PPF, FD, gold, net worth and goals. Type a few numbers and see the answer, the chart and the year-by-year schedule.</p><p class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.veebee.fincalc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsip_calculator_page" rel="noopener" aria-label="Get Finance Calculator on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Z"/><path fill="#00F076" d="m16.8 8.5-3.4 3.5-9.8-10.2c.4-.3 1-.3 1.6 0l11.6 6.7Z"/><path fill="#FF3A44" d="m16.8 15.5-11.6 6.7c-.6.3-1.2.3-1.6 0l9.8-10.2 3.4 3.5Z"/><path fill="#FFD500" d="m20.5 10.6-3.7-2.1-3.4 3.5 3.4 3.5 3.7-2.1c1-.6 1-2.2 0-2.8Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><a class="btn" href="/finance-calculator.html">See the app</a></p></div>
+<div class="rows"><a href="/emi-calculator.html"><span><b>EMI calculator</b><small>Home, car and personal loans</small></span></a><a href="/income-tax-calculator-fy-2026-27.html"><span><b>Income tax, FY <span class="nb">2026-27</span></b><small>New regime or Old, side by side</small></span></a></div></div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="cols">
+<div><h2>Apps</h2><ul><li><a href="/finance-calculator.html">Finance Calculator</a></li><li><a href="/tamilan-calendar.html">Tamilan Calendar 2027</a></li><li><a href="/telugu-calendar.html">Telugu Calendar 2027</a></li><li><a href="/kannada-calendar.html">Kannada Calendar 2027</a></li><li><a href="/hindi-calendar.html">Hindi Calendar 2027</a> <small>soon</small></li><li><a href="/veebee-player.html">VeeBee Player</a> <small>soon</small></li></ul></div>
+<div><h2>Calculators</h2><ul><li><a href="/emi-calculator.html">EMI calculator</a></li><li><a href="/sip-calculator.html">SIP calculator</a></li><li><a href="/income-tax-calculator-fy-2026-27.html">Income tax, FY 2026-27</a></li></ul></div>
+<div><h2>Follow</h2><ul><li><a href="https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps" rel="noopener">Google Play</a></li><li><a href="https://www.youtube.com/@veebeecodeapps" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/veebeecodes/" rel="noopener">LinkedIn</a></li></ul></div>
+<div><h2>Contact and legal</h2><ul><li><a href="mailto:contact@veebeecodes.me">contact@veebeecodes.me</a></li><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div>
+</div>
+<div class="sign" aria-hidden="true"><img src="/assets/img/vb-sign.webp" alt="" width="900" height="323" loading="lazy" decoding="async"></div>
+<p class="base">© <span data-year>2026</span> VeeBee Code Apps, Bengaluru, India. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</div></footer>
+<script src="/vb.js" defer></script>
+<script src="/vb-calc.js" defer></script>
 </body>
 </html>

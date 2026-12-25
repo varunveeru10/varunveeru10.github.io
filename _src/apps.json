@@ -1,0 +1,522 @@
+{
+  "_help": [
+    "ONE FILE FOR EVERY APP. After any change run:  python3 _src/build.py",
+    "status: \"live\" shows the Google Play button and the film everywhere. \"soon\" hides both, puts the app behind the glass and says Coming soon.",
+    "film.youtube: the id at the end of the YouTube link, and film.uploaded: the day it went up, like 2026-12-24. film.file: a film kept on the site, used only while film.youtube is empty. film.says_on_play: true hides the film while the app is \"soon\".",
+    "film_wide: the 16:9 film for wide screens (YouTube id). This is the one place for it. Leave it empty and the site does without it.",
+    "New app: copy an entry, change it, and put its images in assets/apps/<id>/ (icon.webp 256x256, plus each screen as NAME.webp 640, NAME-md.webp 480 and NAME-sm.webp 360 wide) and a 1200x630 share picture at assets/share/<id>.jpg. An entry with no \"page\" shows on the home page only.",
+    "scene: the picture for the app's section on the home page. Each piece is a phone or an image, with x and y (centre, in %), w (width in %), turn and tilt in degrees, and move (how far it drifts on scroll). Later pieces sit in front.",
+    "page: the app's own page. \"sections\" is the order of its parts, and each type (story, scene, arc, bands, dates, words, rain, wipe, wall, gestures, finder, more, try) is one function in app_page.py."
+  ],
+  "studio": {
+    "name": "VeeBee Code Apps",
+    "site": "https://veebeecodes.me/",
+    "email": "contact@veebeecodes.me",
+    "play": "https://play.google.com/store/apps/developer?id=VeeBee+Code+Apps",
+    "youtube": "https://www.youtube.com/@veebeecodeapps",
+    "linkedin": "https://www.linkedin.com/company/veebeecodes/"
+  },
+  "apps": [
+    {
+      "id": "finance-calculator",
+      "package": "com.veebee.fincalc",
+      "status": "live",
+      "kind": "app",
+      "name": "Finance Calculator",
+      "store_name": "EMI SIP Tax & Gold Calculator",
+      "category": "FinanceApplication",
+      "line": "Every money calculator. One app.",
+      "summary": "EMI, SIP, income tax, PPF, FD, gold, net worth and goals. Type a few numbers and see the answer, the chart and the year-by-year schedule.",
+      "pitch": "Your home loan EMI, your SIP, both tax regimes, the value of old gold. Type a few numbers and see the answer, the chart and the year-by-year schedule.",
+      "layout": "left",
+      "scene": [
+        { "phone": "emi", "lift": true, "x": 58, "y": 48, "w": 46, "turn": -12, "tilt": 2, "move": 5 },
+        { "img": "cut-gold", "x": 16, "y": 24, "w": 27, "move": 12 },
+        { "img": "cut-tax", "x": 14, "y": 60, "w": 27, "move": 18 },
+        { "img": "card-goal-car", "x": 36, "y": 88, "w": 54, "rot": 3, "move": 21 }
+      ],
+      "points": [
+        "74 calculators, all free to use",
+        "New and Old tax regimes side by side for FY 2026-27",
+        "Net worth and goals, tracked month by month",
+        "PDF reports with charts, ready to share"
+      ],
+      "colors": { "accent": "#19C592", "glow": "#0B7A60,#1C46C2", "light": "#8FF0CF", "deep": "#06264A" },
+      "film": { "youtube": "MiXP-P4ieK4", "seconds": 32, "uploaded": "2026-12-24", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "586/1204",
+      "screens": {
+        "emi":   { "w": 566, "h": 1204, "alt": "EMI Calculator showing a monthly EMI of ₹34,713", "lifts": [
+          { "img": "card-emi-card",  "x": 51.51, "y": 28.42, "w": 125.57, "rot": -3, "iw": 711, "ih": 548, "z": 1 },
+          { "img": "card-emi-donut", "x": 84.42, "y": 65.29, "w": 82.87,  "rot": 4,  "iw": 469, "ih": 281, "z": 2 } ] },
+        "sip":   { "w": 608, "h": 1264, "alt": "SIP calculation showing an estimated wealth of ₹49,98,152", "lifts": [
+          { "img": "card-sip-card",  "x": 49.92, "y": 60.53, "w": 163.75, "rot": -2, "iw": 720, "ih": 144, "z": 2 } ] },
+        "tax":   { "w": 566, "h": 1184, "alt": "Income Tax calculator comparing the New and Old regimes", "lifts": [
+          { "img": "card-tax-card",  "x": 51.69, "y": 25.87, "w": 125.45, "rot": -3, "iw": 710, "ih": 496, "z": 1 },
+          { "img": "card-tax-bars",  "x": 70.44, "y": 71.65, "w": 121.58, "rot": 3,  "iw": 688, "ih": 306, "z": 2 } ] },
+        "gold":  { "w": 586, "h": 1204, "alt": "Old gold exchange value of ₹2,25,400", "lifts": [
+          { "img": "card-gold-card", "x": 43.04, "y": 24.96, "w": 118.12, "rot": -3, "iw": 692, "ih": 587, "z": 1 },
+          { "img": "card-gold-purity","x": 44.8, "y": 80.29, "w": 132.01, "rot": 2,  "iw": 720, "ih": 116, "z": 2 } ] },
+        "worth": { "w": 586, "h": 1204, "alt": "Net worth asset allocation of ₹15.85 L", "lifts": [
+          { "img": "card-worth-alloc","x": 49.83,"y": 21.1,  "w": 118.94, "rot": -3, "iw": 697, "ih": 596, "z": 1 },
+          { "img": "card-worth-mf",   "x": 44.82,"y": 54.74, "w": 135.95, "rot": 2,  "iw": 720, "ih": 133, "z": 2 },
+          { "img": "card-worth-gold", "x": 51.68,"y": 84.02, "w": 129.13, "rot": -2, "iw": 720, "ih": 126, "z": 2 } ] },
+        "goals": { "w": 586, "h": 1204, "alt": "Financial goals with a Dream Car goal on track", "lifts": [
+          { "img": "card-goal-total", "x": 48.08,"y": 16.8,  "w": 121.74, "rot": -3, "iw": 713, "ih": 307, "z": 1 },
+          { "img": "card-goal-car",   "x": 61.98,"y": 46, "w": 119.24, "rot": 3,  "iw": 699, "ih": 347, "z": 1 } ] }
+      },
+      "hero_screen": "sip",
+      "home_screen": "emi",
+      "page": {
+        "title": "Finance Calculator for Android: EMI, SIP, Income Tax, Gold | VeeBee",
+        "description": "74 Indian money calculators in one Android app: EMI, SIP, income tax for FY 2026-27, PPF, FD, gold, net worth and goals. No login. Free on Google Play.",
+        "headline": "Every money calculator. One app.",
+        "intro": "74 Indian money calculators, from your home loan EMI to the value of old gold. In ₹, with lakh and crore formatting. No login.",
+        "sections": [ { "type": "story" }, { "type": "finder" }, { "type": "more" }, { "type": "try" } ],
+        "story_title": "What it works out for you",
+        "story": [
+          { "screen": "emi",   "bg": "#0C4FB0", "title": "Know your EMI before you sign", "text": "Interest, total cost and the full repayment schedule, year by year. Then see what a prepayment or a balance transfer would save." },
+          { "screen": "sip",   "bg": "#0B1338", "title": "Watch your SIP grow", "text": "Move a slider and the estimate moves with it. SIP, step-up SIP, lumpsum, SWP, CAGR and XIRR, with a year-by-year growth chart." },
+          { "screen": "tax",   "bg": "#075A48", "title": "New vs Old regime, settled in seconds", "text": "Both regimes side by side for FY 2026-27, and which one saves you more. HRA, 80C, 80D, capital gains and gratuity too." },
+          { "screen": "gold",  "bg": "#7A4708", "title": "Know what your old gold is worth", "text": "Enter the weight, the purity and today's rate. See the exchange value, or the full price of new jewellery with making charges, wastage and GST." },
+          { "screen": "worth", "bg": "#42219C", "title": "All your money in one picture", "text": "Add what you own and what you owe, see how it is spread, and log a snapshot every month." },
+          { "screen": "goals", "bg": "#A2301F", "title": "Plan every dream, month by month", "text": "Education, a home, a car, travel or retirement. The app tells you how much to invest each month to get there." }
+        ],
+        "finder_title": "Find your calculator",
+        "finder_text": "Type what you want to work out.",
+        "groups": [
+          { "name": "Loans and EMI", "tools": ["EMI", "Loan amount", "Loan tenure", "Prepayment savings", "Balance transfer", "Loan comparison", "Flat vs reducing rate", "Car loan affordability", "Home loan affordability"] },
+          { "name": "SIP and investments", "tools": ["SIP", "Step-up SIP", "Lumpsum", "SIP vs lumpsum", "Target goal SIP", "SWP", "CAGR", "XIRR", "Stock average price", "Trading profit and loss", "Dividend yield"] },
+          { "name": "Income tax and salary", "tools": ["Income tax, New vs Old", "HRA exemption", "Capital gains tax", "Gratuity", "Advance tax", "Section 80C and 80D", "Home loan tax benefits", "CTC to in-hand salary", "Salary hike"] },
+          { "name": "Gold, silver and jewellery", "tools": ["Gold jewellery price", "Old gold exchange", "Gold loan", "Silver price", "Silver loan", "Diamond jewellery price"] },
+          { "name": "Savings and government schemes", "tools": ["FD", "RD", "Compound interest", "Simple interest", "Chit fund", "Emergency fund", "PPF", "EPF and VPF", "SSY", "SCSS", "NSC", "KVP", "Post Office Monthly Income", "Post Office Time Deposit"] },
+          { "name": "Retirement and property", "tools": ["Retirement corpus", "FIRE", "NPS", "Rent vs buy", "Rental yield", "Stamp duty", "Land and plot area"] },
+          { "name": "Debt and advanced", "tools": ["Credit card EMI", "Credit card payoff", "Debt snowball and avalanche", "Debt-to-income ratio", "Inflation", "Real rate of return", "NPV and IRR", "Bond yield", "Rule of 72"] },
+          { "name": "Quick tools", "tools": ["Percentage", "Discount", "GST", "Profit margin and markup", "Tip and split bill", "Cash denomination counter", "Currency converter"] }
+        ],
+        "more_title": "Send it as a clean PDF",
+        "more_scene": [
+          { "img": "cut-pdf", "x": 44, "y": 49, "w": 68, "move": 5 },
+          { "img": "card-emi-donut", "x": 73, "y": 85, "w": 50, "rot": 4, "move": 14 }
+        ],
+        "more": [
+          { "title": "Charts and tables", "text": "Export a report with charts and year-by-year tables, or send the result as an image or as text for WhatsApp." },
+          { "title": "Set a reminder", "text": "SIPs, EMIs, FD maturity and more, on the day you choose." },
+          { "title": "Keep a backup", "text": "Save everything to a file you control and restore it any time." },
+          { "title": "150 currencies", "text": "Built for India in ₹, with 150 world currencies if you need them." }
+        ],
+        "faq": [
+          { "q": "Is Finance Calculator free?", "a": "Yes. All 74 calculators are free to use. The free plan includes up to 10 saved calculations, 2 goals, 6 net worth items and 2 reminders, and shows ads. VeeBee Pro is a one-time, lifetime purchase that removes ads and unlocks unlimited PDF exports, saved calculations, goals, net worth items and reminders." },
+          { "q": "Do I need an account?", "a": "No. There is no login and no sign-up. Your calculations, net worth, goals and reminders are stored on your device." },
+          { "q": "Which tax year does it use?", "a": "FY 2026-27 slabs, with the New and Old regimes compared side by side so you can see which one saves you more." },
+          { "q": "Where do gold rates and loan rates come from?", "a": "You enter them. Loan rates, stamp duty, gold and silver prices and expected returns are always your own numbers, so the result matches the quote in front of you." },
+          { "q": "Is this a government app?", "a": "No. It is an independent app by VeeBee Code Apps and is not affiliated with any government entity. Results are estimates for planning only. The app's Google Play page lists the official websites its scheme rates and tax rules come from." }
+        ],
+        "note": "Results are estimates for planning only, not financial advice. Finance Calculator is an independent app and is not affiliated with any government entity."
+      }
+    },
+    {
+      "id": "tamilan-calendar",
+      "package": "com.veebee.tamcal",
+      "status": "live",
+      "kind": "calendar",
+      "name": "Tamilan Calendar 2027",
+      "native": "தமிழன் நாள்காட்டி",
+      "lang": "ta",
+      "language": "Tamil",
+      "category": "LifestyleApplication",
+      "line": "Nalla Neram, every morning.",
+      "summary": "A complete Tamil calendar for every day of the year, in Tamil and English.",
+      "pitch": "Nalla Neram and Gowri Nalla Neram for your district, Rasi Palan for all 12 rasis, 10 poruthams for a match, and the Kamba Ramayanam as audio stories.",
+      "layout": "left",
+      "scene": [
+        { "img": "cut-month", "x": 41, "y": 45, "w": 72, "move": 5 },
+        { "phone": "home", "x": 79, "y": 57, "w": 37, "turn": -14, "tilt": 4, "move": 11 },
+        { "img": "cut-audio3", "x": 26, "y": 78, "w": 46, "move": 16 },
+        { "img": "cut-rama", "x": 38, "y": 92, "w": 68, "move": 20 }
+      ],
+      "points": [
+        "Nalla Neram, Gowri Nalla Neram and Hora for your district",
+        "Rasi Palan for all 12 rasis: today, this week, this month",
+        "Thirumana Porutham: 10 poruthams by star",
+        "Kamba Ramayanam audio stories, episode by episode"
+      ],
+      "colors": { "accent": "#FF4B4B", "glow": "#FF3B3B,#C4125A", "light": "#FFB9A8", "deep": "#4A0710" },
+      "film": { "youtube": "i_qVkXq3xvY", "seconds": 45, "uploaded": "2026-12-24", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "640/1310",
+      "screens": {
+        "home-en": { "w": 640, "h": 1422, "alt": "Tamilan Calendar home screen in English, 15 January 2027" },
+        "home": { "w": 640, "h": 1422, "alt": "Tamilan Calendar home screen for Thai Pongal, 15 January 2027" },
+        "daily": { "w": 640, "h": 1422, "alt": "Tamilan Calendar daily panchangam for 15 January 2027" } },
+      "hero_screen": "home",
+      "home_screen": "daily",
+      "page": {
+        "title": "Tamilan Calendar 2027: Nalla Neram, Rasi Palan, Festivals | VeeBee",
+        "description": "Tamil calendar for Android, in Tamil and English. Nalla Neram and Gowri Nalla Neram for your district, Rasi Palan, 10 poruthams, festivals and Ramayanam audio.",
+        "headline": "Nalla Neram, every morning.",
+        "intro": "A complete Tamil calendar for every day of 2027, in Tamil and English. Good times for your district, Rasi Palan, festivals and devotional audio, all in one app.",
+        "sections": [
+          { "type": "arc", "title": "Know the good hours before you step out", "text": "Choose your district and the app marks Nalla Neram, Gowri Nalla Neram, Hora and Rahu Kalam for the day. This is Thai Pongal, as the app shows it.",
+            "day": "Thai Pongal", "date": "15 January 2027", "rise": "06:35", "rise_text": "6:35 AM", "set": "18:00", "set_text": "6:00 PM",
+            "spans": [
+              { "from": "09:30", "to": "10:30", "good": true,  "native": "நல்ல நேரம்", "label": "Nalla Neram", "time": "9:30 to 10:30 AM" },
+              { "from": "10:30", "to": "12:00", "good": false, "native": "இராகு காலம்", "label": "Rahu Kalam", "time": "10:30 AM to 12:00 PM" },
+              { "from": "16:30", "to": "17:30", "good": true,  "native": "நல்ல நேரம்", "label": "Nalla Neram", "time": "4:30 to 5:30 PM" } ] },
+          { "type": "scene", "layout": "right", "bg": "#5E0A14", "title": "Tamil and English dates, side by side", "text": "Pongal, Pournami, Ekadasi, Sashti and Pradosham, with Subha Muhurtham days, viratham days and government holidays, all marked on the month.",
+            "bits": [ { "img": "cut-month", "x": 50, "y": 50, "w": 82, "move": 5 } ] },
+          { "type": "scene", "layout": "left", "bg": "#3A0A2E", "title": "Ten poruthams, by star", "text": "Choose the two stars. Thirumana Porutham checks all 10 and explains what each one means for the couple.",
+            "bits": [
+              { "img": "cut-dial", "x": 50, "y": 53, "w": 58, "move": 6 },
+              { "img": "cut-stars", "x": 50, "y": 17, "w": 80, "move": 11 },
+              { "img": "cut-result", "x": 50, "y": 80, "w": 60, "move": 13 },
+              { "img": "cut-match", "x": 54, "y": 94, "w": 74, "move": 18 } ] },
+          { "type": "scene", "layout": "right", "bg": "#4A1405", "title": "The whole panchangam, read aloud", "text": "Thithi, Nakshatram, Yogam and Karanam with their end times, sunrise and sunset, and Chandrashtamam. Tap the speaker and listen to the day.",
+            "bits": [
+              { "phone": "daily", "x": 38, "y": 51, "w": 46, "turn": 12, "tilt": -3, "move": 5 },
+              { "img": "cut-tithi", "x": 72, "y": 37, "w": 52, "move": 14 },
+              { "img": "cut-neram", "x": 72, "y": 74, "w": 50, "move": 19 } ] },
+          { "type": "scene", "layout": "left", "bg": "#5E0A14", "title": "The Ramayanam, episode by episode", "text": "Listen to the Kamba Ramayanam as audio stories. For the pooja room there are Om, mantras and temple bells, with repeat and a timer.",
+            "ratio": "1/.86",
+            "bits": [
+              { "img": "cut-audio2", "x": 32, "y": 18, "w": 56, "move": 8 },
+              { "img": "cut-audio3", "x": 69, "y": 36, "w": 56, "move": 12 },
+              { "img": "cut-audio4", "x": 33, "y": 54, "w": 56, "move": 10 },
+              { "img": "cut-rama", "x": 50, "y": 81, "w": 88, "move": 17 } ] },
+          { "type": "scene", "layout": "right", "bg": "#3A0A2E", "title": "Rasi Palan for all 12 rasis", "text": "Today, this week and this month. Set your birth star and rasi once, and the palan is yours. Guru, Sani and Rahu-Ketu Peyarchi Palan are here too.",
+            "ratio": "1/.8",
+            "bits": [ { "img": "cut-rasi1", "x": 45, "y": 36, "w": 74, "move": 7 }, { "img": "cut-rasi2", "x": 57, "y": 77, "w": 74, "move": 15 } ] },
+          { "type": "wipe", "title": "In Tamil or in English", "text": "The same day, in the language you read best. Light and dark mode, 12 theme colours and larger text are there too.",
+            "a": { "screen": "home", "label": "Tamil" }, "b": { "screen": "home-en", "label": "English" } },
+          { "type": "wall", "title": "All in one app", "text": "Everything below opens from the app's home.",
+            "labels": ["Daily panchangam", "Monthly calendar", "Rasi Palan", "Peyarchi Palan", "Gowri Nalla Neram", "Hora", "Thirumana Porutham", "Tharapalan", "Important days", "Viratham days", "Vasthu days", "Reminders", "Pooja sounds", "Audio stories", "Thirukkural", "60 Tamil years", "Pancha Patchi", "Dream meanings", "Palli Palan", "Omens", "Nakshatras", "Navagraha", "Rudraksham", "Navaratna gems"] }
+        ],
+        "faq": [
+          { "q": "Is Tamilan Calendar 2027 free?", "a": "Yes. It is free and supported by ads. Watch a short video in the app to use it ad-free for 24 hours." },
+          { "q": "Does it show Nalla Neram for my district?", "a": "Yes. Choose your district in the app and Nalla Neram, Gowri Nalla Neram and Hora follow it. The app does not ask for your phone's location." },
+          { "q": "Can I use it in English?", "a": "Yes. Switch between Tamil and English whenever you like." },
+          { "q": "Does it have a home-screen widget?", "a": "Yes. It shows today's date with the Tamil month and day, the next good time, Rahu Kalam, Yamagandam and Kuligai, Kari Naal and the festival of the day." },
+          { "q": "Can it remind me about festivals and viratham days?", "a": "Yes. Set reminders for festivals, viratham days and your own events. There are daily alerts and a morning summary too." },
+          { "q": "Do I need an account?", "a": "No. There is no account and no sign-in." }
+        ]
+      }
+    },
+    {
+      "id": "telugu-calendar",
+      "package": "com.veebee.telcal",
+      "status": "live",
+      "kind": "calendar",
+      "name": "Telugu Calendar 2027",
+      "native": "తెలుగు క్యాలెండర్",
+      "lang": "te",
+      "language": "Telugu",
+      "category": "LifestyleApplication",
+      "line": "The panchangam, and a padyam a day.",
+      "summary": "A complete Telugu calendar and panchangam for every day of the year, in Telugu and English.",
+      "pitch": "Match two stars on all 36 gunas. Check Rahu Kalam, Durmuhurtam and Varjam before you step out. Then read the day's padyam, from Sumati to Vemana.",
+      "layout": "right",
+      "scene": [
+        { "img": "cut-stars", "x": 50, "y": 17, "w": 82, "move": 4 },
+        { "img": "cut-dial", "x": 50, "y": 55, "w": 58, "move": 9 },
+        { "img": "cut-fest3", "x": 19, "y": 66, "w": 38, "move": 17 },
+        { "img": "cut-fest4", "x": 82, "y": 42, "w": 34, "move": 14 },
+        { "img": "cut-result", "x": 50, "y": 81, "w": 60, "move": 13 },
+        { "img": "cut-dasara", "x": 54, "y": 94, "w": 72, "move": 20 }
+      ],
+      "points": [
+        "Subha Samayam, Rahu Kalam, Durmuhurtam and Varjam",
+        "Nethi Padyam: Sumati, Vemana, Bhaskara and Dasarathi satakams",
+        "Ashta Koota marriage matching, 36 gunas",
+        "Ugadi, Sankranti, Bathukamma, Bonalu, Dasara and more"
+      ],
+      "colors": { "accent": "#2FCB6B", "glow": "#2FCB6B,#0B93A0", "light": "#B0F2C4", "deep": "#053A1D" },
+      "film": { "youtube": "-IP56mCDqiM", "seconds": 43, "uploaded": "2026-12-24", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "640/1246",
+      "screens": { "home": { "w": 640, "h": 1246, "alt": "Telugu Calendar home screen, half in light mode and half in dark mode, with the home-screen widget", "lifts": [
+        { "img": "cut-fest2", "x": 82, "y": 21.5, "w": 80, "z": 1 },
+        { "img": "cut-dial", "x": 74, "y": 79, "w": 82, "z": 2 } ] } },
+      "hero_screen": "home",
+      "home_screen": "home",
+      "page": {
+        "title": "Telugu Calendar 2027: Panchangam, Rasi Phalalu, Muhurtham | VeeBee",
+        "description": "Telugu calendar and panchangam for Android, in Telugu and English. Rahu Kalam, Durmuhurtam and Varjam, 36-guna matching, Rasi Phalalu and a padyam a day.",
+        "headline": "The panchangam, and a padyam a day.",
+        "intro": "A complete Telugu calendar for every day of 2027, in Telugu and English. Subha Samayam, panchangam, Rasi Phalalu, festivals and pooja sounds, all in one app.",
+        "sections": [
+          { "type": "words", "title": "A padyam every morning", "text": "Nethi Padyam brings one verse a day from the four satakams.",
+            "words": [ { "native": "సుమతీ", "label": "Sumati" }, { "native": "వేమన", "label": "Vemana" }, { "native": "భాస్కర", "label": "Bhaskara" }, { "native": "దాశరథి", "label": "Dasarathi" } ] },
+          { "type": "scene", "layout": "split", "bg": "#07502A", "title": "Two stars, 36 gunas", "text": "Ashta Koota matching adds up the gunas for the couple, shows how each koota scores and gives you the result in words.",
+            "bits": [
+              { "img": "cut-dial", "x": 50, "y": 46, "w": 62, "move": 5 },
+              { "img": "cut-stars", "x": 50, "y": 13, "w": 88, "move": 10 },
+              { "img": "cut-result", "x": 50, "y": 76, "w": 64, "move": 12 },
+              { "img": "cut-guna", "x": 50, "y": 92, "w": 74, "move": 17 } ] },
+          { "type": "scene", "layout": "left", "bg": "#0A4A45", "title": "Check the time before you begin", "text": "Rahu Kalam, Yamagandam and Gulika Kalam. Durmuhurtam, Varjam and Amrutha Gadiyalu. Set your district or city and the good times of the day follow it.",
+            "ratio": "1/.9",
+            "bits": [ { "img": "cut-times", "x": 46, "y": 38, "w": 80, "move": 6 }, { "img": "cut-tithi", "x": 60, "y": 82, "w": 74, "move": 15 } ] },
+          { "type": "scene", "layout": "right", "bg": "#53100F", "title": "Ugadi, Bathukamma, Bonalu, Dasara", "text": "Every festival and government holiday, with vratham days, Subha Muhurtham days and an Aabdikam date finder by tithi.",
+            "ratio": "1/1",
+            "bits": [
+              { "img": "cut-fest1", "x": 31, "y": 13, "w": 56, "move": 8 },
+              { "img": "cut-fest2", "x": 69, "y": 29, "w": 56, "move": 12 },
+              { "img": "cut-fest3", "x": 31, "y": 45, "w": 56, "move": 10 },
+              { "img": "cut-fest4", "x": 69, "y": 61, "w": 56, "move": 14 },
+              { "img": "cut-dasara", "x": 50, "y": 85, "w": 90, "move": 18 } ] },
+          { "type": "scene", "layout": "left", "bg": "#07502A", "title": "Rasi Phalalu for all 12 rasis", "text": "Today, this week and this month. Gocharam covers Guru, Shani and Rahu-Ketu, and Tarabalam goes star by star through all 27 nakshatras.",
+            "ratio": "1/.8",
+            "bits": [ { "img": "cut-rasi1", "x": 45, "y": 36, "w": 74, "move": 7 }, { "img": "cut-rasi2", "x": 57, "y": 78, "w": 74, "move": 15 } ] },
+          { "type": "wall", "title": "All in one app", "text": "Everything below opens from the app's home.",
+            "labels": ["Daily panchangam", "Monthly calendar", "Rasi Phalalu", "Gocharam", "Gowri panchangam", "Hora", "Marriage matching", "Tarabalam", "Important days", "Vratham days", "Vaasthu", "Reminders", "Pooja sounds", "Japamala", "Deeparadhana", "Aabdikam", "Dream meanings", "Mole meanings", "Nakshatra trees", "Astro health", "Omens", "Navagrahas", "Rudraksha", "Gems"] }
+        ],
+        "faq": [
+          { "q": "Is Telugu Calendar 2027 free?", "a": "Yes. It is free and supported by ads. Watch short videos in the app to use it ad-free for 24 hours." },
+          { "q": "Are the timings for my own city?", "a": "Yes. Choose your district or city in the app and Subha Samayam follows it. The app does not ask for your phone's location." },
+          { "q": "Can I use it in English?", "a": "Yes. It works in Telugu or English, in light or dark mode, with a choice of app colours." },
+          { "q": "Does it have a home-screen widget?", "a": "Yes. It shows today's date with the Telugu month and tithi, the next Subha Samayam, Rahu Kalam, Yamagandam, Gulika Kalam, sunrise and sunset, in light and dark styles." },
+          { "q": "Can I find the date for an Aabdikam?", "a": "Yes. The Aabdikam date finder works by tithi." },
+          { "q": "Do I need an account?", "a": "No. There is no account and no sign-in." }
+        ]
+      }
+    },
+    {
+      "id": "kannada-calendar",
+      "package": "com.veebee.kancal",
+      "status": "live",
+      "kind": "calendar",
+      "name": "Kannada Calendar 2027",
+      "native": "ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್",
+      "lang": "kn",
+      "language": "Kannada",
+      "category": "LifestyleApplication",
+      "line": "Panchanga, muhurtas and rain stars.",
+      "summary": "A complete Kannada calendar and panchanga for every day of the year, in Kannada and English.",
+      "pitch": "Find a muhurta for a wedding or a griha pravesha. See when each Male Nakshatra begins. Start the morning with one of Sarvajna's vachanas.",
+      "layout": "split",
+      "scene": [
+        { "phone": "muhurta", "x": 50, "y": 49, "w": 43, "turn": 0, "tilt": 0, "move": 5 },
+        { "img": "cut-fest1", "x": 21, "y": 24, "w": 41, "move": 14 },
+        { "img": "cut-fest2", "x": 79, "y": 38, "w": 41, "move": 10 },
+        { "img": "cut-fest3", "x": 21, "y": 57, "w": 42, "move": 17 },
+        { "img": "cut-fest4", "x": 79, "y": 70, "w": 41, "move": 13 },
+        { "img": "cut-dasara", "x": 50, "y": 92, "w": 80, "move": 21 }
+      ],
+      "points": [
+        "Shubha Samaya, Rahu Kala, Yamaganda and Gulika Kala",
+        "Muhurta Finder for marriage, griha pravesha and more",
+        "Vachana of the day: Sarvajna's vachanas",
+        "Male Nakshatra rain stars, with the date each one begins"
+      ],
+      "colors": { "accent": "#FFC928", "glow": "#FFC021,#C96F00", "light": "#FFE9A3", "deep": "#463000" },
+      "film": { "youtube": "QHkt_0d4TFI", "seconds": 50, "uploaded": "2026-12-24", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "640/1310",
+      "screens": { "muhurta": { "w": 640, "h": 1422, "alt": "Kannada Calendar muhurta days for weddings, May 2027" } },
+      "hero_screen": "muhurta",
+      "home_screen": "muhurta",
+      "page": {
+        "title": "Kannada Calendar 2027: Panchanga, Muhurta, Rashi Bhavishya | VeeBee",
+        "description": "Kannada calendar and panchanga for Android, in Kannada and English. Muhurta Finder, Rahu Kala, Male Nakshatra dates, Karnataka festivals and Sarvajna's vachanas.",
+        "headline": "Panchanga, muhurtas and rain stars.",
+        "intro": "A complete Kannada calendar for every day of 2027, in Kannada and English. Shubha Samaya, panchanga, Rashi Bhavishya, Karnataka festivals and pooja sounds, all in one app.",
+        "sections": [
+          { "type": "dates", "title": "Good days for a wedding", "text": "The Muhurta Finder lists good days for a marriage, a naming ceremony, a griha pravesha, a new vehicle or a property. These are the first five wedding days it shows for May 2027.",
+            "aria": "Wedding muhurta days, May 2027", "month": "May",
+            "days": [
+              { "day": 4,  "native": "ಮಂಗಳವಾರ", "label": "Tuesday" },
+              { "day": 7,  "native": "ಶುಕ್ರವಾರ", "label": "Friday" },
+              { "day": 9,  "native": "ಭಾನುವಾರ", "label": "Sunday" },
+              { "day": 13, "native": "ಗುರುವಾರ", "label": "Thursday" },
+              { "day": 14, "native": "ಶುಕ್ರವಾರ", "label": "Friday" } ] },
+          { "type": "rain", "title": "Know when each rain star begins", "text": "Male Nakshatra lists the rain stars of the year, with the date each one begins." },
+          { "type": "scene", "layout": "left", "bg": "#5A1210", "title": "Ugadi to Karnataka Rajyotsava", "text": "Gowri-Ganesha, Mysuru Dasara, Deepavali and the government holidays, with what each festival means and how it is observed.",
+            "ratio": "1/1",
+            "bits": [
+              { "img": "cut-fest1", "x": 31, "y": 13, "w": 56, "move": 8 },
+              { "img": "cut-fest2", "x": 69, "y": 29, "w": 56, "move": 12 },
+              { "img": "cut-fest3", "x": 31, "y": 45, "w": 56, "move": 10 },
+              { "img": "cut-fest4", "x": 69, "y": 61, "w": 56, "move": 14 },
+              { "img": "cut-dasara", "x": 50, "y": 85, "w": 90, "move": 18 } ] },
+          { "type": "words", "title": "A vachana to start the day", "text": "One of Sarvajna's vachanas each day, with the panchanga read aloud if you would rather listen.",
+            "words": [ { "native": "ಸರ್ವಜ್ಞನ ವಚನಗಳು", "label": "Sarvajna's vachanas" } ] },
+          { "type": "scene", "layout": "right", "bg": "#5A3D00", "title": "The day, down to the minute", "text": "Rahu Kala, Yamaganda and Gulika Kala. Tithi, Nakshatra, Yoga and Karana with their end times, a 24-hour Hora table and Gowri Panchanga.",
+            "ratio": "1/.9",
+            "bits": [ { "img": "cut-times", "x": 46, "y": 38, "w": 80, "move": 6 }, { "img": "cut-tithi", "x": 60, "y": 82, "w": 74, "move": 15 } ] },
+          { "type": "scene", "layout": "left", "bg": "#4A2A00", "title": "Ashtakoota, all 36 gunas", "text": "Choose the two stars and see the total, the score for each koota, and the result in words.",
+            "bits": [
+              { "img": "cut-dial", "x": 50, "y": 46, "w": 62, "move": 5 },
+              { "img": "cut-stars", "x": 50, "y": 13, "w": 88, "move": 10 },
+              { "img": "cut-result", "x": 50, "y": 76, "w": 64, "move": 12 },
+              { "img": "cut-guna", "x": 50, "y": 92, "w": 74, "move": 17 } ] },
+          { "type": "scene", "layout": "right", "bg": "#5A3D00", "title": "Rashi Bhavishya for all 12 rashis", "text": "Today, this week and this month, with Gochara Phala for Guru, Shani and Rahu-Ketu, and Tara Bala for your star.",
+            "ratio": "1/.8",
+            "bits": [ { "img": "cut-rasi1", "x": 45, "y": 36, "w": 74, "move": 7 }, { "img": "cut-rasi2", "x": 57, "y": 78, "w": 74, "move": 15 } ] },
+          { "type": "wall", "title": "All in one app", "text": "Everything below opens from the app's home.",
+            "labels": ["Daily panchanga", "Monthly calendar", "Rashi Bhavishya", "Gochara Phala", "Gowri Panchanga", "Hora", "Ashtakoota matching", "Tara Bala", "Important days", "Muhurta days", "Vaastu", "Male Nakshatra", "Pooja sounds", "Japamale", "Lighting the deepa", "Aabdika dates", "Dream meanings", "Mole predictions", "Nakshatra trees", "Dharma Q&A", "Shakunas", "Navagrahas", "Rudraksha", "Navaratna"] }
+        ],
+        "faq": [
+          { "q": "Is Kannada Calendar 2027 free?", "a": "Yes. It is free and supported by ads." },
+          { "q": "What can the Muhurta Finder look for?", "a": "Good days for marriage, naming ceremonies, griha pravesha, and buying a vehicle or property." },
+          { "q": "Can I use it in English?", "a": "Yes. It works in Kannada or English, in light or dark mode." },
+          { "q": "Does it have a home-screen widget?", "a": "Yes. It shows today's date with the Kannada month and tithi, the next Shubha Samaya, Rahu Kala, Yamaganda, Gulika Kala, sunrise and sunset." },
+          { "q": "Can I find the date for an annual shraddha?", "a": "Yes. The Aabdika date finder gives annual shraddha dates by tithi." },
+          { "q": "Do I need an account?", "a": "No. There is no account and no sign-in, and the app does not ask for your phone's location." }
+        ]
+      }
+    },
+    {
+      "id": "hindi-calendar",
+      "package": "com.veebee.hincal",
+      "status": "soon",
+      "kind": "calendar",
+      "name": "Hindi Calendar 2027",
+      "native": "हिंदी कैलेंडर",
+      "lang": "hi",
+      "language": "Hindi",
+      "category": "LifestyleApplication",
+      "line": "Aaj ka panchang, for your own city.",
+      "summary": "A complete Hindi calendar and panchang for every day of the year, in Hindi and English.",
+      "pitch": "Choghadiya for day and night, a muhurat finder for 10 occasions, 36 vrats with puja method and katha, and government holidays for every state.",
+      "layout": "left",
+      "scene": [
+        { "phone": "diwali", "x": 21, "y": 52, "w": 35, "turn": 16, "tilt": -8, "move": 6 },
+        { "phone": "holidays", "x": 79, "y": 52, "w": 35, "turn": -16, "tilt": 8, "move": 6 },
+        { "phone": "choghadiya", "x": 50, "y": 50, "w": 42, "turn": 0, "tilt": 0, "move": 14 }
+      ],
+      "points": [
+        "Choghadiya for day and night, with Rahu Kaal",
+        "Muhurat finder for 10 occasions",
+        "36 vrats with puja method and katha",
+        "Government holidays for every state and union territory"
+      ],
+      "colors": { "accent": "#B870FF", "glow": "#B870FF,#5B2FE0", "light": "#E3C8FF", "deep": "#2C0D52" },
+      "film": { "youtube": "-iC3mLEJJB4", "seconds": 52, "uploaded": "2026-12-24", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "640/1310",
+      "screens": {
+        "home-en": { "w": 640, "h": 1422, "alt": "Hindi Calendar home screen in English, 15 January 2027" },
+        "muhurta": { "w": 640, "h": 1422, "alt": "Hindi Calendar muhurat days for weddings, February 2027" },
+        "home": { "w": 640, "h": 1422, "alt": "Hindi Calendar home screen for Makar Sankranti, 15 January 2027" },
+        "sankranti": { "w": 640, "h": 1422, "alt": "Hindi Calendar page for Makar Sankranti" },
+        "choghadiya": { "w": 640, "h": 1422, "alt": "Hindi Calendar choghadiya for 15 January 2027" },
+        "diwali": { "w": 640, "h": 1422, "alt": "Hindi Calendar page for Diwali 2027" },
+        "holidays": { "w": 640, "h": 1422, "alt": "Hindi Calendar government holidays for 2027" } },
+      "hero_screen": "home",
+      "home_screen": "sankranti",
+      "page": {
+        "title": "Hindi Calendar 2027: Panchang, Choghadiya, Shubh Muhurat | VeeBee",
+        "description": "Hindi calendar and panchang for Android, in Hindi and English. Choghadiya, Rahu Kaal, muhurat for 10 occasions, 36 vrats with katha, and holidays for every state.",
+        "headline": "Aaj ka panchang, for your own city.",
+        "intro": "A complete Hindi calendar for every day of 2027, in Hindi and English. Choghadiya and Rahu Kaal, shubh muhurat, vrat and festivals, Rashifal, Kundli Milan, aarti and chalisa, all in one app.",
+        "sections": [
+          { "type": "bands", "title": "See the day in choghadiya", "text": "Good hours are lit and the hour to avoid is dark. This is the morning of 15 January 2027 in New Delhi, as the app shows it.",
+            "aria": "Choghadiya for the morning of 15 January 2027 in New Delhi",
+            "bands": [
+              { "time": "7:15 to 8:34 AM", "native": "चल", "label": "Chal", "mood": "plain", "text": "For travel and everyday work" },
+              { "time": "8:34 to 9:53 AM", "native": "लाभ", "label": "Labh", "mood": "good", "text": "To start business or studies" },
+              { "time": "9:53 to 11:11 AM", "native": "अमृत", "label": "Amrit", "mood": "good", "text": "Best for any good work" },
+              { "time": "11:11 AM to 12:30 PM", "native": "काल", "label": "Kaal", "mood": "avoid", "text": "Avoid good work" },
+              { "time": "12:30 to 1:49 PM", "native": "शुभ", "label": "Shubh", "mood": "good", "text": "For weddings, puja and auspicious work" } ] },
+          { "type": "story", "title": "A year of good days", "beats": [
+            { "screen": "muhurta",  "bg": "#4B1C86", "title": "Find a muhurat for 10 occasions", "text": "Vivah, namkaran, mundan, griha pravesh, a new vehicle, a property and more, with the dates and hours." },
+            { "screen": "sankranti", "bg": "#7A2A5E", "title": "What each festival means", "text": "Why Makar Sankranti is kept and how to celebrate it at home. The same for Holi, Navratri, Dussehra, Diwali and Chhath Puja." },
+            { "screen": "diwali",   "bg": "#6B2417", "title": "How to keep it, step by step", "text": "Each festival page takes you through the day. The 36 vrats come with their puja method and katha." },
+            { "screen": "holidays", "bg": "#2A2A86", "title": "Holidays for your own state", "text": "Government holidays for every state and union territory, month by month." } ] },
+          { "type": "words", "title": "A doha every day", "text": "From Kabir, Tulsidas and Rahim, along with popular aartis, Hanuman Chalisa and Shiv Chalisa.",
+            "words": [ { "native": "कबीर", "label": "Kabir" }, { "native": "तुलसीदास", "label": "Tulsidas" }, { "native": "रहीम", "label": "Rahim" } ] },
+          { "type": "scene", "layout": "right", "bg": "#33105E", "title": "Diwali, picked out for you", "text": "Muhurat, vrat and festivals sit on the month, in the Purnimanta or the Amanta system. Panchak and Pushya Yog days are marked too.",
+            "bits": [ { "img": "cut-month", "x": 50, "y": 50, "w": 80, "move": 5 } ] },
+          { "type": "scene", "layout": "left", "bg": "#1D1A66", "title": "Kundli Milan out of 36", "text": "Choose the two nakshatras. Ashtakoot matching gives the total, the score for each koot, and the result in words.",
+            "bits": [
+              { "img": "cut-dial", "x": 50, "y": 48, "w": 60, "move": 5 },
+              { "img": "cut-stars", "x": 50, "y": 13, "w": 86, "move": 10 },
+              { "img": "cut-guna", "x": 50, "y": 97, "w": 66, "move": 16 } ] },
+          { "type": "wipe", "title": "In Hindi or in English", "text": "The same day, in the language you read best, in light or dark mode.",
+            "a": { "screen": "home", "label": "Hindi" }, "b": { "screen": "home-en", "label": "English" } },
+          { "type": "wall", "title": "All in one app", "text": "Everything below opens from the app's home.",
+            "labels": ["Aaj ka panchang", "Monthly calendar", "Choghadiya", "Rashifal", "Gochar Phal", "Kundli Milan", "Muhurat finder", "State holidays", "Important days", "Vrat and katha", "Aarti and chalisa", "Dohas", "Puja sounds", "Jap mala", "Graha Hora", "Tara Bal", "Vastu", "Dharma Q&A", "Panchak and Pushya", "Shraddh dates", "Dream meanings", "Navagraha", "Gemstones", "Rudraksha"] }
+        ],
+        "faq": [
+          { "q": "Will Hindi Calendar 2027 be free?", "a": "Yes. It is a free app, supported by ads." },
+          { "q": "Are the timings for my own city?", "a": "Yes. Choose your city in the app and the panchang timings follow it. The app does not ask for your phone's location." },
+          { "q": "Can I use it in English?", "a": "Yes. It works in Hindi or English, in light or dark mode." },
+          { "q": "Which festivals does it cover?", "a": "Hindu, Sikh, Jain, Muslim and Christian festivals, with the meaning of each festival and how it is observed." },
+          { "q": "Does it have a home-screen widget?", "a": "Yes. It shows today's date and the Hindi month, the next Shubh Samay, Rahu Kaal and Yamagand, sunrise and sunset." },
+          { "q": "Do I need an account?", "a": "No. There is no account and no sign-in." }
+        ]
+      }
+    },
+    {
+      "id": "veebee-player",
+      "package": "com.veebee.player",
+      "status": "soon",
+      "kind": "app",
+      "name": "VeeBee Player",
+      "category": "MultimediaApplication",
+      "icons": ["icon-light", "icon"],
+      "line": "Your videos, your music, your playlists.",
+      "summary": "One player for the videos and songs already on your phone, and for the TV playlists you add yourself. It comes with no channels and no content of its own.",
+      "pitch": "One player for the videos and songs already on your phone, with subtitles, touch gestures, lyrics and an equalizer. Add your own TV playlist and browse it with a guide. It comes with no channels and no content of its own.",
+      "layout": "right",
+      "scene": [
+        { "phone": "videos-night", "x": 72, "y": 53, "w": 38, "turn": -14, "tilt": 6, "move": 6 },
+        { "phone": "now-playing", "x": 36, "y": 50, "w": 45, "turn": 12, "tilt": -3, "move": 14 }
+      ],
+      "points": [
+        "Folders, subtitles and touch gestures for your own videos",
+        "Lyrics that keep up with the song",
+        "An equalizer with bass boost",
+        "Add your own playlist and browse it with a TV guide"
+      ],
+      "colors": { "accent": "#4C9BFF", "light": "#BFDcFF", "deep": "#0A2A72" },
+      "film": { "youtube": "", "file": "assets/films/veebee-player.mp4", "seconds": 41, "uploaded": "", "says_on_play": true },
+      "film_wide": "",
+      "ratio": "580/1250",
+      "screens": {
+        "lyrics": { "w": 580, "h": 1257, "alt": "VeeBee Player showing synced lyrics" },
+        "equalizer": { "w": 580, "h": 1257, "alt": "VeeBee Player equalizer with the bass boost preset" },
+        "music-night": { "w": 580, "h": 1252, "alt": "VeeBee Player song list in dark mode" },
+        "videos-day": { "w": 580, "h": 1252, "alt": "VeeBee Player video folders in light mode" },
+        "now-playing":  { "w": 580, "h": 1257, "alt": "VeeBee Player playing a song called Golden Hour" },
+        "videos-night": { "w": 580, "h": 1252, "alt": "VeeBee Player video folders in dark mode" }
+      },
+      "hero_screen": "now-playing",
+      "home_screen": "now-playing",
+      "page": {
+        "title": "VeeBee Player for Android: Your Videos, Music and Playlists | VeeBee",
+        "description": "One Android player for the videos and songs on your phone, with subtitles, touch gestures, synced lyrics and an equalizer. Add your own TV playlist. No content included.",
+        "headline": "Your videos, your music, your playlists.",
+        "intro": "One player for the videos and songs already on your phone, and for the TV playlists you add yourself. It comes with no channels and no content of its own.",
+        "behind": "vinyl",
+        "sections": [
+          { "type": "story", "title": "Your music", "beats": [
+            { "screen": "now-playing", "bg": "#8A3A3C", "title": "Feel every note", "text": "A full-size cover, a clean seek bar, and the lyrics, equalizer, sleep timer and queue one tap away." },
+            { "screen": "lyrics",      "bg": "#28508F", "title": "Lyrics that keep up", "text": "Synced lyrics move with the song. Tap a line to jump to it." },
+            { "screen": "equalizer",   "bg": "#5A2F6B", "title": "Sound you can shape", "text": "A 5-band equalizer with presets, bass boost and a virtualizer for headphones." },
+            { "screen": "music-night", "bg": "#0C2A78", "title": "Your library, in order", "text": "Songs, playlists, albums, artists and folders, with smart playlists for what you added last and what you play most." } ] },
+          { "type": "wipe", "title": "Day or night", "text": "Your video folders in light or dark, or in pure black. Pick up where you left off in either one.",
+            "a": { "screen": "videos-day", "label": "Day" }, "b": { "screen": "videos-night", "label": "Night" } },
+          { "type": "gestures", "title": "Watch with one thumb", "text": "The controls stay out of the picture until you need them.",
+            "moves": [
+              { "move": "updown", "name": "Swipe up or down", "does": "Change the brightness or the volume" },
+              { "move": "side",   "name": "Swipe across", "does": "Find the exact moment" },
+              { "move": "tap",    "name": "Double tap", "does": "Skip 10 seconds" },
+              { "move": "hold",   "name": "Press and hold", "does": "Play at 2x until you let go" },
+              { "move": "pinch",  "name": "Pinch", "does": "Zoom from 0.5x to 3.5x" } ] },
+          { "type": "scene", "layout": "left", "bg": "#0A2C8C", "title": "Add your own playlist", "text": "Bring an M3U playlist or your provider's Xtream Codes login and browse it with a TV guide, categories and favourites. The player supplies no playlists, no channels and no streams.",
+            "ratio": "1/.6",
+            "bits": [ { "img": "cut-guide1", "x": 53, "y": 30, "w": 88, "move": 7 }, { "img": "cut-guide2", "x": 47, "y": 70, "w": 88, "move": 14 } ] },
+          { "type": "wall", "look": "loose", "title": "More of what makes it yours", "text": "Small things that make a player easy to live with.",
+            "labels": ["Video folders", "Touch gestures", "Subtitles", "Picture-in-picture", "Equalizer", "Synced lyrics", "Background play", "Playlists", "Favourites", "TV guide", "App lock", "Themes"] }
+        ],
+        "faq": [
+          { "q": "Does VeeBee Player come with channels?", "a": "No. It is a player only. It does not supply, host or include any playlists, channels, streams or media. You add your own." },
+          { "q": "What can I add?", "a": "Your own M3U or M3U8 playlist, or the Xtream Codes details from an authorised provider. The videos and songs already on your phone show up by themselves once you allow access." },
+          { "q": "Does it support subtitles?", "a": "Yes. Load .srt or .vtt files, adjust the timing if they are out of step, and choose how they look." },
+          { "q": "Will music keep playing when I leave the app?", "a": "Yes. Music plays in the background, with controls in your notifications and on the lock screen." }
+        ],
+        "note": "VeeBee Player is a media player only. Please add only content you have the right to watch or listen to."
+      }
+    }
+  ]
+}
